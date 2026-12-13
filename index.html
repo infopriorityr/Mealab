@@ -4,9 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mealab | L'arte in Bottega a Prato</title>
+    <meta name="description" content="Mealab a Prato: laboratorio artistico, corsi di pittura, Aperipaint e serate Pizza e Pennello. Scopri eventi, attività e prenota su WhatsApp.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://mealab2020.it/">
+
+    <!-- Open Graph per condivisioni social e anteprime -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="it_IT">
+    <meta property="og:site_name" content="Mealab">
+    <meta property="og:title" content="Mealab | L'arte in Bottega a Prato">
+    <meta property="og:description" content="Laboratorio artistico a Prato: corsi di pittura, eventi Pizza e Pennello e Aperipaint. Prenota il tuo posto.">
+    <meta property="og:url" content="https://mealab2020.it/">
+
+    <!-- Dati strutturati per Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Mealab",
+      "description": "Laboratorio artistico, corsi di pittura, eventi Pizza e Pennello e Aperipaint a Prato.",
+      "url": "https://mealab2020.it/",
+      "telephone": "+39 377 309 7253",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Prato",
+        "addressRegion": "PO",
+        "addressCountry": "IT"
+      },
+      "sameAs": [
+        "https://www.instagram.com/mealab2020/"
+      ]
+    }
+    </script>
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -28,23 +63,23 @@
                 <span class="text-2xl font-serif font-bold tracking-tight text-amber-900">Mealab</span>
                 <span class="text-xs uppercase tracking-widest bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full font-semibold">Prato</span>
             </a>
-            
+
             <nav class="hidden md:flex items-center gap-8 font-medium text-stone-600">
                 <a href="#chi-siamo" class="hover:text-amber-800 transition">Chi Siamo</a>
                 <a href="#eventi" class="hover:text-amber-800 transition">Eventi Speciali</a>
-                <a href="#corsi" class="hover:text-amber-800 transition">Corsi & Attività</a>
+                <a href="#corsi" class="hover:text-amber-800 transition">Corsi &amp; Attività</a>
                 <a href="#contatti" class="hover:text-amber-800 transition">Contatti</a>
             </nav>
 
             <div class="flex items-center gap-4">
-                <a href="https://www.instagram.com/mealab2020/" target="_blank" class="bg-gradient-to-tr from-amber-500 via-pink-600 to-purple-700 text-white p-2.5 rounded-full shadow-md hover:opacity-90 transition transform hover:scale-105" aria-label="Instagram">
+                <a href="https://www.instagram.com/mealab2020/" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-tr from-amber-500 via-pink-600 to-purple-700 text-white p-2.5 rounded-full shadow-md hover:opacity-90 transition transform hover:scale-105" aria-label="Instagram">
                     <i class="fa-brands fa-instagram text-lg"></i>
                 </a>
                 <a href="#prenota" class="hidden sm:inline-block bg-stone-900 text-white px-5 py-2.5 rounded-full font-medium text-sm hover:bg-amber-900 transition shadow-sm">
                     Prenota Evento
                 </a>
                 <!-- Mobile menu button -->
-                <button id="menu-btn" class="md:hidden text-stone-700 focus:outline-none p-2">
+                <button id="menu-btn" type="button" aria-label="Apri menu" class="md:hidden text-stone-700 focus:outline-none p-2">
                     <i class="fa-solid fa-bars text-2xl"></i>
                 </button>
             </div>
@@ -54,353 +89,355 @@
         <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-stone-200 px-6 py-4 space-y-3 font-medium">
             <a href="#chi-siamo" class="block text-stone-700 hover:text-amber-800">Chi Siamo</a>
             <a href="#eventi" class="block text-stone-700 hover:text-amber-800">Eventi Speciali</a>
-            <a href="#corsi" class="block text-stone-700 hover:text-amber-800">Corsi & Attività</a>
+            <a href="#corsi" class="block text-stone-700 hover:text-amber-800">Corsi &amp; Attività</a>
             <a href="#contatti" class="block text-stone-700 hover:text-amber-800">Contatti</a>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="relative bg-stone-900 text-white overflow-hidden py-24 lg:py-32">
-        <div class="absolute inset-0 opacity-40 bg-[radial-gradient(#d97706_1px,transparent_1px)] [background-size:16px_16px]"></div>
-        <div class="absolute inset-0 bg-gradient-to-r from-stone-950 via-stone-900/80 to-transparent"></div>
-        
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div class="lg:col-span-7 space-y-6">
-                <span class="inline-flex items-center gap-2 bg-amber-500/20 text-amber-300 border border-amber-500/30 px-3 py-1 rounded-full text-sm font-medium">
-                    <i class="fa-solid fa-paintbrush text-xs"></i> Laboratorio Artistico a Prato
-                </span>
-                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold tracking-tight leading-tight">
-                    Colora la tua creatività da <span class="text-amber-400 italic">Mealab</span>
-                </h1>
-                <p class="text-lg text-stone-300 max-w-xl">
-                    Spazio d'arte, bottega creativa e incontri a Prato. Corsi di pittura, eventi unici come <span class="text-white font-semibold">Pizza e Pennello</span> e aperitivi creativi per riscoprire il piacere di creare insieme.
+    <main>
+        <!-- Hero Section -->
+        <section class="relative bg-stone-900 text-white overflow-hidden py-24 lg:py-32">
+            <div class="absolute inset-0 opacity-40 bg-[radial-gradient(#d97706_1px,transparent_1px)] [background-size:16px_16px]"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-stone-950 via-stone-900/80 to-transparent"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="inline-flex items-center gap-2 bg-amber-500/20 text-amber-300 border border-amber-500/30 px-3 py-1 rounded-full text-sm font-medium">
+                        <i class="fa-solid fa-paintbrush text-xs"></i> Laboratorio Artistico a Prato
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold tracking-tight leading-tight">
+                        Colora la tua creatività da <span class="text-amber-400 italic">Mealab</span>
+                    </h1>
+                    <p class="text-lg text-stone-300 max-w-xl">
+                        Spazio d'arte, bottega creativa e incontri a Prato. Corsi di pittura, eventi unici come <span class="text-white font-semibold">Pizza e Pennello</span> e aperitivi creativi per riscoprire il piacere di creare insieme.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a href="#eventi" class="bg-amber-600 hover:bg-amber-700 text-white px-8 py-3.5 rounded-full font-semibold transition shadow-lg shadow-amber-900/30 flex items-center gap-2">
+                            Scopri gli Eventi <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
+                        <a href="https://www.instagram.com/mealab2020/" target="_blank" rel="noopener noreferrer" class="border border-stone-700 hover:bg-stone-800 text-white px-6 py-3.5 rounded-full font-semibold transition flex items-center gap-2">
+                            <i class="fa-brands fa-instagram text-amber-400"></i> Seguici su Instagram
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Highlight Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-stone-800/80 border border-stone-700 rounded-3xl p-6 sm:p-8 shadow-2xl backdrop-blur-sm relative overflow-hidden">
+                        <div class="absolute -right-10 -top-10 w-40 h-40 bg-amber-500/10 rounded-full blur-2xl"></div>
+                        <span class="bg-amber-500 text-stone-950 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full inline-block mb-4">Prossimo Evento Top</span>
+                        <h2 class="text-2xl font-serif font-bold mb-2">Pizza e Pennello 🍕🎨</h2>
+                        <p class="text-stone-300 text-sm mb-6">Il 14 Gennaio: una serata indimenticabile tra buon cibo, risate e colori. Posti limitati!</p>
+
+                        <div class="space-y-3 mb-6 text-sm text-stone-300 border-t border-b border-stone-700 py-4">
+                            <div class="flex items-center justify-between">
+                                <span class="flex items-center gap-2"><i class="fa-regular fa-calendar text-amber-400"></i> Data:</span>
+                                <span class="font-semibold text-white">14 Gennaio</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="flex items-center gap-2"><i class="fa-solid fa-tag text-amber-400"></i> Quota:</span>
+                                <span class="font-semibold text-white">€ 25 a persona</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="flex items-center gap-2"><i class="fa-solid fa-gift text-amber-400"></i> Include:</span>
+                                <span class="font-semibold text-white">Pizza + Tela + Materiale + Istruttore</span>
+                            </div>
+                        </div>
+
+                        <a href="#prenota" onclick="selezionaEvento('Pizza e Pennello')" class="block w-full text-center bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold py-3.5 rounded-xl transition shadow-md">
+                            Prenota il tuo posto
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chi Siamo -->
+        <section id="chi-siamo" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <span class="text-amber-700 font-semibold tracking-wider uppercase text-sm">L'Arte in Bottega</span>
+                        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-stone-900">Un laboratorio d'arte nel cuore di Prato</h2>
+                        <p class="text-stone-600 leading-relaxed">
+                            <strong>Mealab</strong> nasce a Prato come uno spazio accogliente dove la creatività incontra la socialità. Non la solita galleria fredda, ma una vera e propria bottega artistica aperta a tutti: principianti e appassionati.
+                        </p>
+                        <p class="text-stone-600 leading-relaxed">
+                            Organizziamo corsi di pittura regolari, laboratori espressivi ed eventi tematici originali per staccare dalla routine quotidiana, sperimentare con i colori (tempere, acrilici e tecniche miste) e portare a casa la propria opera d'arte.
+                        </p>
+                        <div class="grid grid-cols-2 gap-6 pt-4">
+                            <div class="border-l-2 border-amber-600 pl-4">
+                                <h3 class="font-bold text-stone-900 text-xl">Prato e dintorni</h3>
+                                <p class="text-stone-500 text-sm">Bottega creativa a Prato (PO)</p>
+                            </div>
+                            <div class="border-l-2 border-amber-600 pl-4">
+                                <h3 class="font-bold text-stone-900 text-xl">@mealab2020</h3>
+                                <p class="text-stone-500 text-sm">Community attiva su Instagram</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <div class="bg-amber-100 rounded-3xl h-64 flex items-center justify-center text-amber-800 font-serif italic text-xl p-6 text-center shadow-inner">
+                                "L'arte scaccia dall'anima la polvere della vita quotidiana."
+                            </div>
+                            <div class="bg-stone-200 rounded-3xl h-40 flex flex-col items-center justify-center text-stone-600 text-sm font-medium p-4 text-center">
+                                <i class="fa-solid fa-palette text-3xl mb-2 text-stone-500"></i> Laboratori Creativi
+                            </div>
+                        </div>
+                        <div class="space-y-4 pt-8">
+                            <div class="bg-stone-900 text-white rounded-3xl h-40 flex flex-col items-center justify-center p-6 text-center shadow-lg">
+                                <i class="fa-solid fa-pizza-slice text-amber-400 text-2xl mb-2"></i>
+                                <span class="font-semibold">Eventi Social &amp; Food</span>
+                            </div>
+                            <div class="bg-amber-700 text-white rounded-3xl h-64 flex flex-col items-center justify-center p-6 text-center shadow-lg">
+                                <i class="fa-solid fa-wine-glass text-amber-300 text-3xl mb-2"></i>
+                                <span class="font-bold font-serif text-xl">Aperipaint</span>
+                                <span class="text-xs text-amber-200 mt-1">Dipingi sorseggiando un drink</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eventi in Evidenza -->
+        <section id="eventi" class="py-20 bg-stone-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-amber-700 font-semibold tracking-wider uppercase text-sm">Esperienze imperdibili</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-stone-900 mt-2">I nostri Eventi Speciali</h2>
+                    <p class="text-stone-600 mt-4">Unisciti a noi per serate all'insegna dell'arte, del buon cibo e del relax. Non serve alcuna esperienza precedente!</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+
+                    <!-- Evento 1: Pizza e Pennello -->
+                    <article class="bg-white rounded-3xl shadow-xl overflow-hidden border border-stone-200 flex flex-col justify-between transform hover:-translate-y-1 transition duration-300">
+                        <div>
+                            <div class="bg-gradient-to-r from-amber-600 to-orange-600 p-6 text-white relative">
+                                <span class="absolute top-4 right-4 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">In Evidenza</span>
+                                <span class="text-xs font-semibold uppercase tracking-widest text-amber-200 block mb-1">🗓️ Programmato per il 14 Gennaio</span>
+                                <h3 class="text-2xl font-serif font-bold">Pizza e Pennello</h3>
+                                <p class="text-amber-100 text-sm mt-1">Mangia, dipingi e divertiti in compagnia.</p>
+                            </div>
+                            <div class="p-6 sm:p-8 space-y-4">
+                                <div class="flex items-baseline justify-between border-b border-stone-100 pb-4">
+                                    <span class="text-stone-500 font-medium">Costo a persona</span>
+                                    <span class="text-3xl font-bold font-serif text-amber-900">€ 25</span>
+                                </div>
+                                <ul class="space-y-3 text-stone-600 text-sm">
+                                    <li class="flex items-center gap-3">
+                                        <i class="fa-solid fa-circle-check text-amber-600"></i>
+                                        <span><strong>Pizza tutti insieme</strong> prima di metterci all'opera</span>
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <i class="fa-solid fa-circle-check text-amber-600"></i>
+                                        <span><strong>Tutto il materiale</strong> incluso (tela e tempere)</span>
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <i class="fa-solid fa-circle-check text-amber-600"></i>
+                                        <span><strong>Istruttore dedicato</strong> passo dopo passo</span>
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <i class="fa-solid fa-circle-check text-amber-600"></i>
+                                        <span>Porti a casa la <strong>tua opera su tela</strong> finita</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="p-6 sm:p-8 pt-0">
+                            <a href="#prenota" onclick="selezionaEvento('Pizza e Pennello')" class="block w-full bg-stone-900 hover:bg-amber-900 text-white text-center font-bold py-3.5 rounded-xl transition shadow-md">
+                                Prenota per Pizza e Pennello (14 Gennaio)
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Evento 2: Aperipaint -->
+                    <article class="bg-white rounded-3xl shadow-xl overflow-hidden border border-stone-200 flex flex-col justify-between transform hover:-translate-y-1 transition duration-300">
+                        <div>
+                            <div class="bg-gradient-to-r from-stone-800 to-stone-900 p-6 text-white relative">
+                                <span class="absolute top-4 right-4 bg-amber-500/20 text-amber-300 border border-amber-500/30 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Popolare</span>
+                                <span class="text-xs font-semibold uppercase tracking-widest text-amber-400 block mb-1">🎨 Disponibile su prenotazione</span>
+                                <h3 class="text-2xl font-serif font-bold">Aperipaint</h3>
+                                <p class="text-stone-300 text-sm mt-1">Creatività, pennelli e aperitivo in bottega.</p>
+                            </div>
+                            <div class="p-6 sm:p-8 space-y-4">
+                                <div class="flex items-baseline justify-between border-b border-stone-100 pb-4">
+                                    <span class="text-stone-500 font-medium">Costo a persona</span>
+                                    <span class="text-3xl font-bold font-serif text-amber-900">€ 16</span>
+                                </div>
+                                <ul class="space-y-3 text-stone-600 text-sm">
+                                    <li class="flex items-center gap-3">
+                                        <i class="fa-solid fa-circle-check text-amber-600"></i>
+                                        <span><strong>Aperitivo offerto dalla casa</strong> per rompere il ghiaccio</span>
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <i class="fa-solid fa-circle-check text-amber-600"></i>
+                                        <span><strong>Tela e colori</strong> forniti da Mealab</span>
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <i class="fa-solid fa-circle-check text-amber-600"></i>
+                                        <span><strong>Istruttore d'arte</strong> per guidarti nella pittura</span>
+                                    </li>
+                                    <li class="flex items-center gap-3">
+                                        <i class="fa-solid fa-circle-check text-amber-600"></i>
+                                        <span>Consigliato per gruppi, coppie e serate tra amici</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="p-6 sm:p-8 pt-0">
+                            <a href="#prenota" onclick="selezionaEvento('Aperipaint')" class="block w-full bg-amber-600 hover:bg-amber-700 text-white text-center font-bold py-3.5 rounded-xl transition shadow-md">
+                                Prenota Aperipaint (€ 16)
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Corsi e Attività -->
+        <section id="corsi" class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-amber-700 font-semibold tracking-wider uppercase text-sm">Impara e sperimenta</span>
+                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-stone-900 mt-2">Corsi di Pittura &amp; Laboratori</h2>
+                    <p class="text-stone-600 mt-4">Scopri i percorsi formativi di Mealab a Prato pensati per esprimere al meglio il tuo potenziale artistico.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-stone-50 p-8 rounded-3xl border border-stone-200 hover:border-amber-600 transition">
+                        <div class="w-12 h-12 bg-amber-100 text-amber-800 rounded-2xl flex items-center justify-center text-xl font-bold mb-6">01</div>
+                        <h3 class="text-xl font-serif font-bold text-stone-900 mb-3">Corsi di Pittura Base</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed">Ideali per chi parte da zero. Impara l'uso delle tempere, degli acrilici, la teoria dei colori e le basi della composizione su tela.</p>
+                    </div>
+                    <div class="bg-stone-50 p-8 rounded-3xl border border-stone-200 hover:border-amber-600 transition">
+                        <div class="w-12 h-12 bg-amber-100 text-amber-800 rounded-2xl flex items-center justify-center text-xl font-bold mb-6">02</div>
+                        <h3 class="text-xl font-serif font-bold text-stone-900 mb-3">Laboratori Creativi Liberi</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed">Spazi condivisi in bottega dove dipingere in libertà confrontandosi con altri artisti e ricevendo consigli mirati dal nostro staff.</p>
+                    </div>
+                    <div class="bg-stone-50 p-8 rounded-3xl border border-stone-200 hover:border-amber-600 transition">
+                        <div class="w-12 h-12 bg-amber-100 text-amber-800 rounded-2xl flex items-center justify-center text-xl font-bold mb-6">03</div>
+                        <h3 class="text-xl font-serif font-bold text-stone-900 mb-3">Eventi Privati &amp; Party</h3>
+                        <p class="text-stone-600 text-sm leading-relaxed">Vuoi festeggiare un compleanno o un addio al nubilato in modo originale? Organizziamo sessioni di pittura private su misura.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instagram Banner -->
+        <section class="bg-gradient-to-r from-purple-900 via-pink-800 to-amber-700 text-white py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
+                <div class="inline-flex items-center justify-center w-16 h-16 bg-white/10 backdrop-blur-md rounded-full text-3xl mb-2">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-serif font-bold">Segui <span class="text-amber-300">@mealab2020</span> su Instagram</h2>
+                <p class="text-stone-200 max-w-xl mx-auto text-sm sm:text-base">
+                    Guarda le foto dei laboratori precedenti, le opere dei nostri partecipanti e resta aggiornato su tutte le novità in bottega a Prato.
                 </p>
-                <div class="flex flex-wrap gap-4 pt-4">
-                    <a href="#eventi" class="bg-amber-600 hover:bg-amber-700 text-white px-8 py-3.5 rounded-full font-semibold transition shadow-lg shadow-amber-900/30 flex items-center gap-2">
-                        Scopri gli Eventi <i class="fa-solid fa-arrow-right text-sm"></i>
-                    </a>
-                    <a href="https://www.instagram.com/mealab2020/" target="_blank" class="border border-stone-700 hover:bg-stone-800 text-white px-6 py-3.5 rounded-full font-semibold transition flex items-center gap-2">
-                        <i class="fa-brands fa-instagram text-amber-400"></i> Seguici su Instagram
+                <div>
+                    <a href="https://www.instagram.com/mealab2020/" target="_blank" rel="noopener noreferrer" class="inline-block bg-white text-stone-900 font-bold px-8 py-3.5 rounded-full hover:bg-amber-100 transition shadow-lg">
+                        Visita il profilo Instagram
                     </a>
                 </div>
             </div>
+        </section>
 
-            <!-- Hero Highlight Card -->
-            <div class="lg:col-span-5">
-                <div class="bg-stone-800/80 border border-stone-700 rounded-3xl p-6 sm:p-8 shadow-2xl backdrop-blur-sm relative overflow-hidden">
-                    <div class="absolute -right-10 -top-10 w-40 h-40 bg-amber-500/10 rounded-full blur-2xl"></div>
-                    <span class="bg-amber-500 text-stone-950 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full inline-block mb-4">Prossimo Evento Top</span>
-                    <h3 class="text-2xl font-serif font-bold mb-2">Pizza e Pennello 🍕🎨</h3>
-                    <p class="text-stone-300 text-sm mb-6">Il 14 Gennaio: una serata indimenticabile tra buon cibo, risate e colori. Posti limitati!</p>
-                    
-                    <div class="space-y-3 mb-6 text-sm text-stone-300 border-t border-b border-stone-700 py-4">
-                        <div class="flex items-center justify-between">
-                            <span class="flex items-center gap-2"><i class="fa-regular fa-calendar text-amber-400"></i> Data:</span>
-                            <span class="font-semibold text-white">14 Gennaio</span>
-                        </div>
-                        <div class="flex items-center justify-between">
-                            <span class="flex items-center gap-2"><i class="fa-solid fa-tag text-amber-400"></i> Quota:</span>
-                            <span class="font-semibold text-white">€ 25 a persona</span>
-                        </div>
-                        <div class="flex items-center justify-between">
-                            <span class="flex items-center gap-2"><i class="fa-solid fa-gift text-amber-400"></i> Include:</span>
-                            <span class="font-semibold text-white">Pizza + Tela + Materiale + Istruttore</span>
-                        </div>
-                    </div>
+        <!-- Prenota / Contatti Section -->
+        <section id="prenota" class="py-20 bg-stone-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
 
-                    <a href="#prenota" onclick="selezionaEvento('Pizza e Pennello')" class="block w-full text-center bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold py-3.5 rounded-xl transition shadow-md">
-                        Prenota il tuo posto
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Chi Siamo -->
-    <section id="chi-siamo" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                <div class="space-y-6">
-                    <span class="text-amber-700 font-semibold tracking-wider uppercase text-sm">L'Arte in Bottega</span>
-                    <h2 class="text-3xl sm:text-4xl font-serif font-bold text-stone-900">Un laboratorio d'arte nel cuore di Prato</h2>
-                    <p class="text-stone-600 leading-relaxed">
-                        <strong>Mealab</strong> nasce a Prato come uno spazio accogliente dove la creatività incontra la socialità. Non la solita galleria fredda, ma una vera e propria bottega artistica aperta a tutti: principianti e appassionati.
-                    </p>
-                    <p class="text-stone-600 leading-relaxed">
-                        Organizziamo corsi di pittura regolari, laboratori espressivi ed eventi tematici originali per staccare dalla routine quotidiana, sperimentare con i colori (tempere, acrilici e tecniche miste) e portare a casa la propria opera d'arte.
-                    </p>
-                    <div class="grid grid-cols-2 gap-6 pt-4">
-                        <div class="border-l-2 border-amber-600 pl-4">
-                            <h4 class="font-bold text-stone-900 text-xl">Prato e dintorni</h4>
-                            <p class="text-stone-500 text-sm">Bottega creativa a Prato (PO)</p>
-                        </div>
-                        <div class="border-l-2 border-amber-600 pl-4">
-                            <h4 class="font-bold text-stone-900 text-xl">@mealab2020</h4>
-                            <p class="text-stone-500 text-sm">Community attiva su Instagram</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="grid grid-cols-2 gap-4">
-                    <div class="space-y-4">
-                        <div class="bg-amber-100 rounded-3xl h-64 flex items-center justify-center text-amber-800 font-serif italic text-xl p-6 text-center shadow-inner">
-                            "L'arte scaccia dall'anima la polvere della vita quotidiana."
-                        </div>
-                        <div class="bg-stone-200 rounded-3xl h-40 flex flex-col items-center justify-center text-stone-600 text-sm font-medium p-4 text-center">
-                            <i class="fa-solid fa-palette text-3xl mb-2 text-stone-500"></i> Laboratori Creativi
-                        </div>
-                    </div>
-                    <div class="space-y-4 pt-8">
-                        <div class="bg-stone-900 text-white rounded-3xl h-40 flex flex-col items-center justify-center p-6 text-center shadow-lg">
-                            <i class="fa-solid fa-pizza-slice text-amber-400 text-2xl mb-2"></i>
-                            <span class="font-semibold">Eventi Social & Food</span>
-                        </div>
-                        <div class="bg-amber-700 text-white rounded-3xl h-64 flex flex-col items-center justify-center p-6 text-center shadow-lg">
-                            <i class="fa-solid fa-wine-glass text-amber-300 text-3xl mb-2"></i>
-                            <span class="font-bold font-serif text-xl">Aperipaint</span>
-                            <span class="text-xs text-amber-200 mt-1">Dipingi sorseggiando un drink</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Eventi in Evidenza -->
-    <section id="eventi" class="py-20 bg-stone-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-amber-700 font-semibold tracking-wider uppercase text-sm">Esperienze imperdibili</span>
-                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-stone-900 mt-2">I nostri Eventi Speciali</h2>
-                <p class="text-stone-600 mt-4">Unisciti a noi per serate all'insegna dell'arte, del buon cibo e del relax. Non serve alcuna esperienza precedente!</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
-                
-                <!-- Evento 1: Pizza e Pennello -->
-                <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-stone-200 flex flex-col justify-between transform hover:-translate-y-1 transition duration-300">
-                    <div>
-                        <div class="bg-gradient-to-r from-amber-600 to-orange-600 p-6 text-white relative">
-                            <span class="absolute top-4 right-4 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">In Evidenza</span>
-                            <span class="text-xs font-semibold uppercase tracking-widest text-amber-200 block mb-1">🗓️ Programmato per il 14 Gennaio</span>
-                            <h3 class="text-2xl font-serif font-bold">Pizza e Pennello</h3>
-                            <p class="text-amber-100 text-sm mt-1">Mangia, dipingi e divertiti in compagnia.</p>
-                        </div>
-                        <div class="p-6 sm:p-8 space-y-4">
-                            <div class="flex items-baseline justify-between border-b border-stone-100 pb-4">
-                                <span class="text-stone-500 font-medium">Costo a persona</span>
-                                <span class="text-3xl font-bold font-serif text-amber-900">€ 25</span>
-                            </div>
-                            <ul class="space-y-3 text-stone-600 text-sm">
-                                <li class="flex items-center gap-3">
-                                    <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                    <span><strong>Pizza tutti insieme</strong> prima di metterci all'opera</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                    <span><strong>Tutto il materiale</strong> incluso (tela e tempere)</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                    <span><strong>Istruttore dedicato</strong> passo dopo passo</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                    <span>Porti a casa la <strong>tua opera su tela</strong> finita</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="p-6 sm:p-8 pt-0">
-                        <a href="#prenota" onclick="selezionaEvento('Pizza e Pennello')" class="block w-full bg-stone-900 hover:bg-amber-900 text-white text-center font-bold py-3.5 rounded-xl transition shadow-md">
-                            Prenota per Pizza e Pennello (14 Gennaio)
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Evento 2: Aperipaint -->
-                <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-stone-200 flex flex-col justify-between transform hover:-translate-y-1 transition duration-300">
-                    <div>
-                        <div class="bg-gradient-to-r from-stone-800 to-stone-900 p-6 text-white relative">
-                            <span class="absolute top-4 right-4 bg-amber-500/20 text-amber-300 border border-amber-500/30 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Popolare</span>
-                            <span class="text-xs font-semibold uppercase tracking-widest text-amber-400 block mb-1">🎨 Disponibile su prenotazione</span>
-                            <h3 class="text-2xl font-serif font-bold">Aperipaint</h3>
-                            <p class="text-stone-300 text-sm mt-1">Creatività, pennelli e aperitivo in bottega.</p>
-                        </div>
-                        <div class="p-6 sm:p-8 space-y-4">
-                            <div class="flex items-baseline justify-between border-b border-stone-100 pb-4">
-                                <span class="text-stone-500 font-medium">Costo a persona</span>
-                                <span class="text-3xl font-bold font-serif text-amber-900">€ 16</span>
-                            </div>
-                            <ul class="space-y-3 text-stone-600 text-sm">
-                                <li class="flex items-center gap-3">
-                                    <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                    <span><strong>Aperitivo offerto dalla casa</strong> per rompere il ghiaccio</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                    <span><strong>Tela e colori</strong> forniti da Mealab</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                    <span><strong>Istruttore d'arte</strong> per guidarti nella pittura</span>
-                                </li>
-                                <li class="flex items-center gap-3">
-                                    <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                    <span>Consigliato per gruppi, coppie e serate tra amici</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="p-6 sm:p-8 pt-0">
-                        <a href="#prenota" onclick="selezionaEvento('Aperipaint')" class="block w-full bg-amber-600 hover:bg-amber-700 text-white text-center font-bold py-3.5 rounded-xl transition shadow-md">
-                            Prenota Aperipaint (€ 16)
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Corsi e Attività -->
-    <section id="corsi" class="py-20 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-amber-700 font-semibold tracking-wider uppercase text-sm">Impara e sperimenta</span>
-                <h2 class="text-3xl sm:text-4xl font-serif font-bold text-stone-900 mt-2">Corsi di Pittura & Laboratori</h2>
-                <p class="text-stone-600 mt-4">Scopri i percorsi formativi di Mealab a Prato pensati per esprimere al meglio il tuo potenziale artistico.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-stone-50 p-8 rounded-3xl border border-stone-200 hover:border-amber-600 transition">
-                    <div class="w-12 h-12 bg-amber-100 text-amber-800 rounded-2xl flex items-center justify-center text-xl font-bold mb-6">01</div>
-                    <h3 class="text-xl font-serif font-bold text-stone-900 mb-3">Corsi di Pittura Base</h3>
-                    <p class="text-stone-600 text-sm leading-relaxed">Ideali per chi parte da zero. Impara l'uso delle tempere, degli acrilici, la teoria dei colori e le basi della composizione su tela.</p>
-                </div>
-                <div class="bg-stone-50 p-8 rounded-3xl border border-stone-200 hover:border-amber-600 transition">
-                    <div class="w-12 h-12 bg-amber-100 text-amber-800 rounded-2xl flex items-center justify-center text-xl font-bold mb-6">02</div>
-                    <h3 class="text-xl font-serif font-bold text-stone-900 mb-3">Laboratori Creativi Liberi</h3>
-                    <p class="text-stone-600 text-sm leading-relaxed">Spazi condivisi in bottega dove dipingere in libertà confrontandosi con altri artisti e ricevendo consigli mirati dal nostro staff.</p>
-                </div>
-                <div class="bg-stone-50 p-8 rounded-3xl border border-stone-200 hover:border-amber-600 transition">
-                    <div class="w-12 h-12 bg-amber-100 text-amber-800 rounded-2xl flex items-center justify-center text-xl font-bold mb-6">03</div>
-                    <h3 class="text-xl font-serif font-bold text-stone-900 mb-3">Eventi Privati & Party</h3>
-                    <p class="text-stone-600 text-sm leading-relaxed">Vuoi festeggiare un compleanno o un addio al nubilato in modo originale? Organizziamo sessioni di pittura private su misura.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Instagram Banner -->
-    <section class="bg-gradient-to-r from-purple-900 via-pink-800 to-amber-700 text-white py-16">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-            <div class="inline-flex items-center justify-center w-16 h-16 bg-white/10 backdrop-blur-md rounded-full text-3xl mb-2">
-                <i class="fa-brands fa-instagram"></i>
-            </div>
-            <h2 class="text-3xl sm:text-4xl font-serif font-bold">Segui <span class="text-amber-300">@mealab2020</span> su Instagram</h2>
-            <p class="text-stone-200 max-w-xl mx-auto text-sm sm:text-base">
-                Guarda le foto dei laboratori precedenti, le opere dei nostri partecipanti e resta aggiornato su tutte le novità in bottega a Prato.
-            </p>
-            <div>
-                <a href="https://www.instagram.com/mealab2020/" target="_blank" class="inline-block bg-white text-stone-900 font-bold px-8 py-3.5 rounded-full hover:bg-amber-100 transition shadow-lg">
-                    Visita il profilo Instagram
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Prenota / Contatti Section -->
-    <section id="prenota" class="py-20 bg-stone-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
-                
-                <!-- Info Contatti -->
-                <div class="lg:col-span-5 space-y-8">
-                    <div>
-                        <span class="text-amber-700 font-semibold tracking-wider uppercase text-sm">Vieni a trovarci</span>
-                        <h2 class="text-3xl sm:text-4xl font-serif font-bold text-stone-900 mt-2">Contatta Mealab</h2>
-                        <p class="text-stone-600 mt-4">Compila il modulo: verrai reindirizzato direttamente su WhatsApp con il messaggio già pronto per confermare subito!</p>
-                    </div>
-
-                    <div class="space-y-4">
-                        <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-stone-200">
-                            <div class="bg-emerald-100 text-emerald-800 p-3 rounded-xl">
-                                <i class="fa-brands fa-whatsapp text-xl"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-stone-900">WhatsApp Diretto</h4>
-                                <a href="https://wa.me/393773097253" target="_blank" class="text-emerald-700 hover:underline text-sm font-medium">+39 377 309 7253</a>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-stone-200">
-                            <div class="bg-amber-100 text-amber-800 p-3 rounded-xl">
-                                <i class="fa-solid fa-location-dot text-xl"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-stone-900">Zona</h4>
-                                <p class="text-stone-600 text-sm">Prato e dintorni (PO)</p>
-                            </div>
-                        </div>
-
-                        <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-stone-200">
-                            <div class="bg-amber-100 text-amber-800 p-3 rounded-xl">
-                                <i class="fa-brands fa-instagram text-xl"></i>
-                            </div>
-                            <div>
-                                <h4 class="font-bold text-stone-900">Social Media</h4>
-                                <a href="https://www.instagram.com/mealab2020/" target="_blank" class="text-amber-700 hover:underline text-sm font-medium">@mealab2020</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Modulo Prenotazione / Contatto -->
-                <div id="contatti" class="lg:col-span-7 bg-white p-8 sm:p-10 rounded-3xl shadow-xl border border-stone-200">
-                    <h3 class="text-2xl font-serif font-bold text-stone-900 mb-2">Prenota via WhatsApp</h3>
-                    <p class="text-stone-500 text-sm mb-6">Inserisci i tuoi dati qui sotto e clicca sul pulsante verde per inviarci il messaggio precompilato su WhatsApp.</p>
-                    
-                    <form id="booking-form" class="space-y-4" onsubmit="inviaWhatsApp(event)">
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label for="nome" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Nome e Cognome *</label>
-                                <input id="nome" type="text" required class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-emerald-600 transition" placeholder="Es. Giulia Bianchi">
-                            </div>
-                            <div>
-                                <label for="telefono" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Il tuo numero di telefono *</label>
-                                <input id="telefono" type="tel" required class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-emerald-600 transition" placeholder="Es. 333 1234567">
-                            </div>
-                        </div>
-
+                    <!-- Info Contatti -->
+                    <div class="lg:col-span-5 space-y-8">
                         <div>
-                            <label for="select-evento" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Evento o Corso di Interesse</label>
-                            <select id="select-evento" class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-emerald-600 transition">
-                                <option value="Pizza e Pennello (14 Gennaio - 25€ a persona)">Pizza e Pennello (14 Gennaio - €25)</option>
-                                <option value="Aperipaint (16€ a persona)">Aperipaint (€16)</option>
-                                <option value="Corsi di Pittura">Corsi di Pittura Generali</option>
-                                <option value="Altra richiesta">Altra richiesta</option>
-                            </select>
+                            <span class="text-amber-700 font-semibold tracking-wider uppercase text-sm">Vieni a trovarci</span>
+                            <h2 class="text-3xl sm:text-4xl font-serif font-bold text-stone-900 mt-2">Contatta Mealab</h2>
+                            <p class="text-stone-600 mt-4">Compila il modulo: verrai reindirizzato direttamente su WhatsApp con il messaggio già pronto per confermare subito!</p>
                         </div>
 
-                        <div>
-                            <label for="persone" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Numero di partecipanti</label>
-                            <input id="persone" type="number" min="1" value="1" required class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-emerald-600 transition">
-                        </div>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-stone-200">
+                                <div class="bg-emerald-100 text-emerald-800 p-3 rounded-xl">
+                                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-stone-900">WhatsApp Diretto</h3>
+                                    <a href="https://wa.me/393773097253" target="_blank" rel="noopener noreferrer" class="text-emerald-700 hover:underline text-sm font-medium">+39 377 309 7253</a>
+                                </div>
+                            </div>
 
-                        <div>
-                            <label for="note" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Note / Intolleranze (Opzionale)</label>
-                            <textarea id="note" rows="3" class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-emerald-600 transition" placeholder="Eventuali allergie/intolleranze per la pizza o domande..."></textarea>
-                        </div>
+                            <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-stone-200">
+                                <div class="bg-amber-100 text-amber-800 p-3 rounded-xl">
+                                    <i class="fa-solid fa-location-dot text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-stone-900">Zona</h3>
+                                    <p class="text-stone-600 text-sm">Prato e dintorni (PO)</p>
+                                </div>
+                            </div>
 
-                        <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 rounded-xl transition shadow-md flex items-center justify-center gap-2 text-base">
-                            <i class="fa-brands fa-whatsapp text-2xl"></i> Invia Prenotazione su WhatsApp
-                        </button>
-                    </form>
+                            <div class="flex items-start gap-4 bg-white p-5 rounded-2xl shadow-sm border border-stone-200">
+                                <div class="bg-amber-100 text-amber-800 p-3 rounded-xl">
+                                    <i class="fa-brands fa-instagram text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-stone-900">Social Media</h3>
+                                    <a href="https://www.instagram.com/mealab2020/" target="_blank" rel="noopener noreferrer" class="text-amber-700 hover:underline text-sm font-medium">@mealab2020</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Modulo Prenotazione / Contatto -->
+                    <div id="contatti" class="lg:col-span-7 bg-white p-8 sm:p-10 rounded-3xl shadow-xl border border-stone-200">
+                        <h3 class="text-2xl font-serif font-bold text-stone-900 mb-2">Prenota via WhatsApp</h3>
+                        <p class="text-stone-500 text-sm mb-6">Inserisci i tuoi dati qui sotto e clicca sul pulsante verde per inviarci il messaggio precompilato su WhatsApp.</p>
+
+                        <form id="booking-form" class="space-y-4" onsubmit="inviaWhatsApp(event)">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="nome" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Nome e Cognome *</label>
+                                    <input id="nome" type="text" required class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-emerald-600 transition" placeholder="Es. Giulia Bianchi">
+                                </div>
+                                <div>
+                                    <label for="telefono" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Il tuo numero di telefono *</label>
+                                    <input id="telefono" type="tel" required class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-emerald-600 transition" placeholder="Es. 333 1234567">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="select-evento" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Evento o Corso di Interesse</label>
+                                <select id="select-evento" class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-emerald-600 transition">
+                                    <option value="Pizza e Pennello (14 Gennaio - 25€ a persona)">Pizza e Pennello (14 Gennaio - €25)</option>
+                                    <option value="Aperipaint (16€ a persona)">Aperipaint (€16)</option>
+                                    <option value="Corsi di Pittura">Corsi di Pittura Generali</option>
+                                    <option value="Altra richiesta">Altra richiesta</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="persone" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Numero di partecipanti</label>
+                                <input id="persone" type="number" min="1" value="1" required class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-emerald-600 transition">
+                            </div>
+
+                            <div>
+                                <label for="note" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Note / Intolleranze (Opzionale)</label>
+                                <textarea id="note" rows="3" class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-emerald-600 transition" placeholder="Eventuali allergie/intolleranze per la pizza o domande..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 rounded-xl transition shadow-md flex items-center justify-center gap-2 text-base">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i> Invia Prenotazione su WhatsApp
+                            </button>
+                        </form>
+                    </div>
+
                 </div>
-
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="bg-stone-950 text-stone-400 py-12 border-t border-stone-800">
@@ -410,10 +447,10 @@
                 <p class="text-xs text-stone-500 mt-1">Laboratorio Artistico a Prato • Tutti i diritti riservati</p>
             </div>
             <div class="flex flex-wrap justify-center items-center gap-6 text-sm">
-                <a href="https://wa.me/393773097253" target="_blank" class="hover:text-white transition flex items-center gap-2">
+                <a href="https://wa.me/393773097253" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-2">
                     <i class="fa-brands fa-whatsapp text-emerald-400"></i> +39 377 309 7253
                 </a>
-                <a href="https://www.instagram.com/mealab2020/" target="_blank" class="hover:text-white transition flex items-center gap-2">
+                <a href="https://www.instagram.com/mealab2020/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-2">
                     <i class="fa-brands fa-instagram text-amber-400"></i> Instagram @mealab2020
                 </a>
             </div>
@@ -421,13 +458,12 @@
     </footer>
 
     <!-- Pulsante WhatsApp Flottante in basso a destra -->
-    <a href="https://wa.me/393773097253?text=Ciao%20Mealab!%20Vorrei%20avere%20informazioni%20sui%20vostri%20eventi%20e%20corsi." target="_blank" aria-label="Contattaci su WhatsApp" class="fixed bottom-6 right-6 z-50 bg-emerald-600 hover:bg-emerald-500 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-3xl transition transform hover:scale-110">
+    <a href="https://wa.me/393773097253?text=Ciao%20Mealab!%20Vorrei%20avere%20informazioni%20sui%20vostri%20eventi%20e%20corsi." target="_blank" rel="noopener noreferrer" aria-label="Contattaci su WhatsApp" class="fixed bottom-6 right-6 z-50 bg-emerald-600 hover:bg-emerald-500 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-3xl transition transform hover:scale-110">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
 
     <!-- JavaScript Interattivo -->
     <script>
-        // Toggle Mobile Menu
         const menuBtn = document.getElementById('menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
 
@@ -435,7 +471,6 @@
             mobileMenu.classList.toggle('hidden');
         });
 
-        // Preseleziona l'evento nel dropdown quando si clicca su una card
         function selezionaEvento(nomeEvento) {
             const select = document.getElementById('select-evento');
             for (let i = 0; i < select.options.length; i++) {
@@ -446,7 +481,6 @@
             }
         }
 
-        // Compone il messaggio e apre WhatsApp al numero 3773097253
         function inviaWhatsApp(event) {
             event.preventDefault();
 
@@ -461,7 +495,7 @@
             messaggio += `📞 *Telefono:* ${telefono}\n`;
             messaggio += `🖌️ *Evento/Corso:* ${evento}\n`;
             messaggio += `👥 *Partecipanti:* ${persone}\n`;
-            
+
             if (note) {
                 messaggio += `📝 *Note:* ${note}\n`;
             }
@@ -469,7 +503,7 @@
             const numeroDestinatario = "393773097253";
             const urlWhatsApp = `https://wa.me/${numeroDestinatario}?text=${encodeURIComponent(messaggio)}`;
 
-            window.open(urlWhatsApp, '_blank');
+            window.open(urlWhatsApp, '_blank', 'noopener,noreferrer');
         }
     </script>
 </body>
