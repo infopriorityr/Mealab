@@ -15,6 +15,7 @@
     <meta property="og:title" content="Mealab | L'arte in Bottega a Prato">
     <meta property="og:description" content="Laboratorio artistico a Prato: corsi di pittura, eventi Pizza e Pennello e Aperipaint. Prenota il tuo posto.">
     <meta property="og:url" content="https://mealab2020.it/">
+    <meta property="og:image" content="https://mealab2020.it/logo.jpg">
 
     <!-- Dati strutturati per Google -->
     <script type="application/ld+json">
@@ -24,6 +25,7 @@
       "name": "Mealab",
       "description": "Laboratorio artistico, corsi di pittura, eventi Pizza e Pennello e Aperipaint a Prato.",
       "url": "https://mealab2020.it/",
+      "image": "https://mealab2020.it/logo.jpg",
       "telephone": "+39 377 309 7253",
       "address": {
         "@type": "PostalAddress",
@@ -57,11 +59,19 @@
 <body class="bg-stone-50 text-stone-800 antialiased selection:bg-amber-200 selection:text-amber-900">
 
     <!-- Header / Navbar -->
-    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-stone-200">
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-stone-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <a href="#" class="flex items-center gap-2">
-                <span class="text-2xl font-serif font-bold tracking-tight text-amber-900">Mealab</span>
-                <span class="text-xs uppercase tracking-widest bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full font-semibold">Prato</span>
+            <a href="#" class="flex items-center gap-3">
+                <img
+                    src="logo.jpg"
+                    alt="Logo Mealab"
+                    class="w-11 h-11 rounded-full object-cover border border-amber-200 shadow-sm shrink-0"
+                    onerror="this.style.display='none';"
+                >
+                <div class="flex items-center gap-2">
+                    <span class="text-2xl font-serif font-bold tracking-tight text-amber-900">Mealab</span>
+                    <span class="text-xs uppercase tracking-widest bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full font-semibold">Prato</span>
+                </div>
             </a>
 
             <nav class="hidden md:flex items-center gap-8 font-medium text-stone-600">
@@ -71,26 +81,27 @@
                 <a href="#contatti" class="hover:text-amber-800 transition">Contatti</a>
             </nav>
 
-            <div class="flex items-center gap-4">
+            <div class="flex items-center gap-3 sm:gap-4">
                 <a href="https://www.instagram.com/mealab2020/" target="_blank" rel="noopener noreferrer" class="bg-gradient-to-tr from-amber-500 via-pink-600 to-purple-700 text-white p-2.5 rounded-full shadow-md hover:opacity-90 transition transform hover:scale-105" aria-label="Instagram">
                     <i class="fa-brands fa-instagram text-lg"></i>
                 </a>
-                <a href="#prenota" class="hidden sm:inline-block bg-stone-900 text-white px-5 py-2.5 rounded-full font-medium text-sm hover:bg-amber-900 transition shadow-sm">
+                <a href="#prenota" data-evento-target="pizza" class="hidden sm:inline-block bg-stone-900 text-white px-5 py-2.5 rounded-full font-medium text-sm hover:bg-amber-900 transition shadow-sm">
                     Prenota Evento
                 </a>
                 <!-- Mobile menu button -->
-                <button id="menu-btn" type="button" aria-label="Apri menu" class="md:hidden text-stone-700 focus:outline-none p-2">
-                    <i class="fa-solid fa-bars text-2xl"></i>
+                <button id="menu-btn" type="button" aria-label="Apri menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden text-stone-700 focus:outline-none p-2">
+                    <i id="menu-icon" class="fa-solid fa-bars text-2xl"></i>
                 </button>
             </div>
         </div>
 
         <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-stone-200 px-6 py-4 space-y-3 font-medium">
-            <a href="#chi-siamo" class="block text-stone-700 hover:text-amber-800">Chi Siamo</a>
-            <a href="#eventi" class="block text-stone-700 hover:text-amber-800">Eventi Speciali</a>
-            <a href="#corsi" class="block text-stone-700 hover:text-amber-800">Corsi &amp; Attività</a>
-            <a href="#contatti" class="block text-stone-700 hover:text-amber-800">Contatti</a>
+            <a href="#chi-siamo" class="mobile-nav-link block text-stone-700 hover:text-amber-800">Chi Siamo</a>
+            <a href="#eventi" class="mobile-nav-link block text-stone-700 hover:text-amber-800">Eventi Speciali</a>
+            <a href="#corsi" class="mobile-nav-link block text-stone-700 hover:text-amber-800">Corsi &amp; Attività</a>
+            <a href="#contatti" class="mobile-nav-link block text-stone-700 hover:text-amber-800">Contatti</a>
+            <a href="#prenota" data-evento-target="pizza" class="mobile-nav-link block bg-amber-600 text-white text-center py-2.5 rounded-xl font-semibold">Prenota Evento</a>
         </div>
     </header>
 
@@ -127,24 +138,24 @@
                         <div class="absolute -right-10 -top-10 w-40 h-40 bg-amber-500/10 rounded-full blur-2xl"></div>
                         <span class="bg-amber-500 text-stone-950 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full inline-block mb-4">Prossimo Evento Top</span>
                         <h2 class="text-2xl font-serif font-bold mb-2">Pizza e Pennello 🍕🎨</h2>
-                        <p class="text-stone-300 text-sm mb-6">Il 14 Gennaio: una serata indimenticabile tra buon cibo, risate e colori. Posti limitati!</p>
+                        <p id="hero-pizza-desc" class="text-stone-300 text-sm mb-6">Il 14 Gennaio: una serata indimenticabile tra buon cibo, risate e colori. Posti limitati!</p>
 
                         <div class="space-y-3 mb-6 text-sm text-stone-300 border-t border-b border-stone-700 py-4">
                             <div class="flex items-center justify-between">
                                 <span class="flex items-center gap-2"><i class="fa-regular fa-calendar text-amber-400"></i> Data:</span>
-                                <span class="font-semibold text-white">14 Gennaio</span>
+                                <span id="hero-pizza-data" class="font-semibold text-white">14 Gennaio</span>
                             </div>
                             <div class="flex items-center justify-between">
                                 <span class="flex items-center gap-2"><i class="fa-solid fa-tag text-amber-400"></i> Quota:</span>
-                                <span class="font-semibold text-white">€ 25 a persona</span>
+                                <span id="hero-pizza-prezzo" class="font-semibold text-white">€ 25 a persona</span>
                             </div>
-                            <div class="flex items-center justify-between">
-                                <span class="flex items-center gap-2"><i class="fa-solid fa-gift text-amber-400"></i> Include:</span>
-                                <span class="font-semibold text-white">Pizza + Tela + Materiale + Istruttore</span>
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="flex items-center gap-2 shrink-0"><i class="fa-solid fa-gift text-amber-400"></i> Include:</span>
+                                <span class="font-semibold text-white text-right">Pizza + Tela + Materiale + Istruttore</span>
                             </div>
                         </div>
 
-                        <a href="#prenota" onclick="selezionaEvento('Pizza e Pennello')" class="block w-full text-center bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold py-3.5 rounded-xl transition shadow-md">
+                        <a href="#prenota" data-evento-target="pizza" class="block w-full text-center bg-amber-500 hover:bg-amber-400 text-stone-950 font-bold py-3.5 rounded-xl transition shadow-md">
                             Prenota il tuo posto
                         </a>
                     </div>
@@ -217,37 +228,37 @@
                         <div>
                             <div class="bg-gradient-to-r from-amber-600 to-orange-600 p-6 text-white relative">
                                 <span class="absolute top-4 right-4 bg-white/20 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">In Evidenza</span>
-                                <span class="text-xs font-semibold uppercase tracking-widest text-amber-200 block mb-1">🗓️ Programmato per il 14 Gennaio</span>
+                                <span id="card-pizza-data" class="text-xs font-semibold uppercase tracking-widest text-amber-200 block mb-1">🗓️ Programmato per il 14 Gennaio</span>
                                 <h3 class="text-2xl font-serif font-bold">Pizza e Pennello</h3>
-                                <p class="text-amber-100 text-sm mt-1">Mangia, dipingi e divertiti in compagnia.</p>
+                                <p id="card-pizza-sottotitolo" class="text-amber-100 text-sm mt-1">Mangia, dipingi e divertiti in compagnia.</p>
                             </div>
                             <div class="p-6 sm:p-8 space-y-4">
                                 <div class="flex items-baseline justify-between border-b border-stone-100 pb-4">
                                     <span class="text-stone-500 font-medium">Costo a persona</span>
-                                    <span class="text-3xl font-bold font-serif text-amber-900">€ 25</span>
+                                    <span id="card-pizza-prezzo" class="text-3xl font-bold font-serif text-amber-900">€ 25</span>
                                 </div>
                                 <ul class="space-y-3 text-stone-600 text-sm">
                                     <li class="flex items-center gap-3">
                                         <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                        <span><strong>Pizza tutti insieme</strong> prima di metterci all'opera</span>
+                                        <span id="pizza-inc-1"><strong>Pizza tutti insieme</strong> prima di metterci all'opera</span>
                                     </li>
                                     <li class="flex items-center gap-3">
                                         <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                        <span><strong>Tutto il materiale</strong> incluso (tela e tempere)</span>
+                                        <span id="pizza-inc-2"><strong>Tutto il materiale</strong> incluso (tela e tempere)</span>
                                     </li>
                                     <li class="flex items-center gap-3">
                                         <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                        <span><strong>Istruttore dedicato</strong> passo dopo passo</span>
+                                        <span id="pizza-inc-3"><strong>Istruttore dedicato</strong> passo dopo passo</span>
                                     </li>
                                     <li class="flex items-center gap-3">
                                         <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                        <span>Porti a casa la <strong>tua opera su tela</strong> finita</span>
+                                        <span id="pizza-inc-4">Porti a casa la <strong>tua opera su tela</strong> finita</span>
                                     </li>
                                 </ul>
                             </div>
                         </div>
                         <div class="p-6 sm:p-8 pt-0">
-                            <a href="#prenota" onclick="selezionaEvento('Pizza e Pennello')" class="block w-full bg-stone-900 hover:bg-amber-900 text-white text-center font-bold py-3.5 rounded-xl transition shadow-md">
+                            <a id="btn-prenota-pizza" href="#prenota" data-evento-target="pizza" class="block w-full bg-stone-900 hover:bg-amber-900 text-white text-center font-bold py-3.5 rounded-xl transition shadow-md">
                                 Prenota per Pizza e Pennello (14 Gennaio)
                             </a>
                         </div>
@@ -258,37 +269,37 @@
                         <div>
                             <div class="bg-gradient-to-r from-stone-800 to-stone-900 p-6 text-white relative">
                                 <span class="absolute top-4 right-4 bg-amber-500/20 text-amber-300 border border-amber-500/30 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Popolare</span>
-                                <span class="text-xs font-semibold uppercase tracking-widest text-amber-400 block mb-1">🎨 Disponibile su prenotazione</span>
+                                <span id="card-aperi-stato" class="text-xs font-semibold uppercase tracking-widest text-amber-400 block mb-1">🎨 Disponibile su prenotazione</span>
                                 <h3 class="text-2xl font-serif font-bold">Aperipaint</h3>
-                                <p class="text-stone-300 text-sm mt-1">Creatività, pennelli e aperitivo in bottega.</p>
+                                <p id="card-aperi-sottotitolo" class="text-stone-300 text-sm mt-1">Creatività, pennelli e aperitivo in bottega.</p>
                             </div>
                             <div class="p-6 sm:p-8 space-y-4">
                                 <div class="flex items-baseline justify-between border-b border-stone-100 pb-4">
                                     <span class="text-stone-500 font-medium">Costo a persona</span>
-                                    <span class="text-3xl font-bold font-serif text-amber-900">€ 16</span>
+                                    <span id="card-aperi-prezzo" class="text-3xl font-bold font-serif text-amber-900">€ 16</span>
                                 </div>
                                 <ul class="space-y-3 text-stone-600 text-sm">
                                     <li class="flex items-center gap-3">
                                         <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                        <span><strong>Aperitivo offerto dalla casa</strong> per rompere il ghiaccio</span>
+                                        <span id="aperi-inc-1"><strong>Aperitivo offerto dalla casa</strong> per rompere il ghiaccio</span>
                                     </li>
                                     <li class="flex items-center gap-3">
                                         <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                        <span><strong>Tela e colori</strong> forniti da Mealab</span>
+                                        <span id="aperi-inc-2"><strong>Tela e colori</strong> forniti da Mealab</span>
                                     </li>
                                     <li class="flex items-center gap-3">
                                         <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                        <span><strong>Istruttore d'arte</strong> per guidarti nella pittura</span>
+                                        <span id="aperi-inc-3"><strong>Istruttore d'arte</strong> per guidarti nella pittura</span>
                                     </li>
                                     <li class="flex items-center gap-3">
                                         <i class="fa-solid fa-circle-check text-amber-600"></i>
-                                        <span>Consigliato per gruppi, coppie e serate tra amici</span>
+                                        <span id="aperi-inc-4">Consigliato per gruppi, coppie e serate tra amici</span>
                                     </li>
                                 </ul>
                             </div>
                         </div>
                         <div class="p-6 sm:p-8 pt-0">
-                            <a href="#prenota" onclick="selezionaEvento('Aperipaint')" class="block w-full bg-amber-600 hover:bg-amber-700 text-white text-center font-bold py-3.5 rounded-xl transition shadow-md">
+                            <a id="btn-prenota-aperi" href="#prenota" data-evento-target="aperi" class="block w-full bg-amber-600 hover:bg-amber-700 text-white text-center font-bold py-3.5 rounded-xl transition shadow-md">
                                 Prenota Aperipaint (€ 16)
                             </a>
                         </div>
@@ -396,7 +407,7 @@
                         <h3 class="text-2xl font-serif font-bold text-stone-900 mb-2">Prenota via WhatsApp</h3>
                         <p class="text-stone-500 text-sm mb-6">Inserisci i tuoi dati qui sotto e clicca sul pulsante verde per inviarci il messaggio precompilato su WhatsApp.</p>
 
-                        <form id="booking-form" class="space-y-4" onsubmit="inviaWhatsApp(event)">
+                        <form id="booking-form" class="space-y-4">
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <div>
                                     <label for="nome" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Nome e Cognome *</label>
@@ -411,10 +422,10 @@
                             <div>
                                 <label for="select-evento" class="block text-xs font-semibold uppercase tracking-wider text-stone-600 mb-1">Evento o Corso di Interesse</label>
                                 <select id="select-evento" class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-emerald-600 transition">
-                                    <option value="Pizza e Pennello (14 Gennaio - 25€ a persona)">Pizza e Pennello (14 Gennaio - €25)</option>
-                                    <option value="Aperipaint (16€ a persona)">Aperipaint (€16)</option>
-                                    <option value="Corsi di Pittura">Corsi di Pittura Generali</option>
-                                    <option value="Altra richiesta">Altra richiesta</option>
+                                    <option id="opt-pizza" value="pizza">Pizza e Pennello (14 Gennaio - €25 a persona)</option>
+                                    <option id="opt-aperi" value="aperi">Aperipaint (€16 a persona)</option>
+                                    <option id="opt-corsi" value="corsi">Corsi di Pittura Generali</option>
+                                    <option id="opt-altro" value="altro">Altra richiesta</option>
                                 </select>
                             </div>
 
@@ -428,9 +439,14 @@
                                 <textarea id="note" rows="3" class="w-full bg-stone-50 border border-stone-300 rounded-xl px-4 py-3 text-stone-800 focus:outline-none focus:border-emerald-600 transition" placeholder="Eventuali allergie/intolleranze per la pizza o domande..."></textarea>
                             </div>
 
-                            <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 rounded-xl transition shadow-md flex items-center justify-center gap-2 text-base">
+                            <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-4 rounded-xl transition shadow-md flex items-center justify-center gap-2 text-base cursor-pointer">
                                 <i class="fa-brands fa-whatsapp text-2xl"></i> Invia Prenotazione su WhatsApp
                             </button>
+
+                            <div id="whatsapp-feedback" class="hidden bg-emerald-50 border border-emerald-200 text-emerald-900 rounded-xl p-4 text-sm">
+                                <p class="font-semibold">Messaggio pronto per WhatsApp!</p>
+                                <p class="mt-1">Se la finestra non si è aperta automaticamente, <a id="whatsapp-fallback-link" href="#" target="_blank" rel="noopener noreferrer" class="underline font-bold text-emerald-700">clicca qui per aprire WhatsApp</a>.</p>
+                            </div>
                         </form>
                     </div>
 
@@ -442,9 +458,17 @@
     <!-- Footer -->
     <footer class="bg-stone-950 text-stone-400 py-12 border-t border-stone-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
-            <div>
-                <span class="text-2xl font-serif font-bold text-white tracking-tight">Mealab</span>
-                <p class="text-xs text-stone-500 mt-1">Laboratorio Artistico a Prato • Tutti i diritti riservati</p>
+            <div class="flex items-center justify-center md:justify-start gap-3">
+                <img
+                    src="logo.jpg"
+                    alt="Logo Mealab"
+                    class="w-10 h-10 rounded-full object-cover border border-stone-700 shrink-0"
+                    onerror="this.style.display='none';"
+                >
+                <div>
+                    <span class="text-2xl font-serif font-bold text-white tracking-tight">Mealab</span>
+                    <p class="text-xs text-stone-500 mt-1">Laboratorio Artistico a Prato • Tutti i diritti riservati</p>
+                </div>
             </div>
             <div class="flex flex-wrap justify-center items-center gap-6 text-sm">
                 <a href="https://wa.me/393773097253" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-2">
@@ -453,58 +477,293 @@
                 <a href="https://www.instagram.com/mealab2020/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition flex items-center gap-2">
                     <i class="fa-brands fa-instagram text-amber-400"></i> Instagram @mealab2020
                 </a>
+                <button id="open-cookie-settings" type="button" class="hover:text-white transition underline underline-offset-4 cursor-pointer">
+                    Preferenze Cookie
+                </button>
             </div>
         </div>
     </footer>
 
+    <!-- Banner Cookie -->
+    <div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Informativa sui cookie" class="hidden fixed bottom-4 left-4 right-4 md:left-6 md:right-auto md:max-w-md z-50 bg-white text-stone-800 border border-stone-200 rounded-2xl shadow-2xl p-5 space-y-4">
+        <div class="flex items-start gap-3">
+            <div class="bg-amber-100 text-amber-800 p-2.5 rounded-xl shrink-0">
+                <i class="fa-solid fa-cookie-bite text-lg"></i>
+            </div>
+            <div>
+                <h2 class="font-serif font-bold text-stone-900 text-base">Informativa Cookie</h2>
+                <p class="text-xs text-stone-600 mt-1 leading-relaxed">
+                    Usiamo cookie tecnici per il funzionamento del sito e, previo tuo consenso, cookie per migliorare l'esperienza e i contenuti social.
+                </p>
+            </div>
+        </div>
+        <div class="flex flex-wrap gap-2 justify-end">
+            <button id="cookie-essential" type="button" class="px-4 py-2 rounded-xl border border-stone-300 text-stone-700 hover:bg-stone-100 text-xs font-semibold transition cursor-pointer">
+                Solo essenziali
+            </button>
+            <button id="cookie-accept" type="button" class="px-4 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-semibold transition cursor-pointer">
+                Accetta tutti
+            </button>
+        </div>
+    </div>
+
     <!-- Pulsante WhatsApp Flottante in basso a destra -->
-    <a href="https://wa.me/393773097253?text=Ciao%20Mealab!%20Vorrei%20avere%20informazioni%20sui%20vostri%20eventi%20e%20corsi." target="_blank" rel="noopener noreferrer" aria-label="Contattaci su WhatsApp" class="fixed bottom-6 right-6 z-50 bg-emerald-600 hover:bg-emerald-500 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-3xl transition transform hover:scale-110">
+    <a href="https://wa.me/393773097253?text=Ciao%20Mealab!%20Vorrei%20avere%20informazioni%20sui%20vostri%20eventi%20e%20corsi." target="_blank" rel="noopener noreferrer" aria-label="Contattaci su WhatsApp" class="fixed bottom-6 right-6 z-40 bg-emerald-600 hover:bg-emerald-500 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-3xl transition transform hover:scale-110">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
 
     <!-- JavaScript Interattivo -->
     <script>
+        const DEFAULT_EVENT_CONFIG = {
+            PIZZA_DATA: "14 Gennaio",
+            PIZZA_PREZZO: "25",
+            PIZZA_SOTTOTITOLO: "Mangia, dipingi e divertiti in compagnia.",
+            PIZZA_DESCRIZIONE: "Una serata indimenticabile tra buon cibo, risate e colori. Posti limitati!",
+            PIZZA_INCLUDE_1: "Pizza tutti insieme prima di metterci all'opera",
+            PIZZA_INCLUDE_2: "Tutto il materiale incluso (tela e tempere)",
+            PIZZA_INCLUDE_3: "Istruttore dedicato passo dopo passo",
+            PIZZA_INCLUDE_4: "Porti a casa la tua opera su tela finita",
+            PIZZA_SELECT_LABEL: "Pizza e Pennello (14 Gennaio - €25 a persona)",
+            APERI_STATO: "Disponibile su prenotazione",
+            APERI_PREZZO: "16",
+            APERI_SOTTOTITOLO: "Creatività, pennelli e aperitivo in bottega.",
+            APERI_INCLUDE_1: "Aperitivo offerto dalla casa per rompere il ghiaccio",
+            APERI_INCLUDE_2: "Tela e colori forniti da Mealab",
+            APERI_INCLUDE_3: "Istruttore d'arte per guidarti nella pittura",
+            APERI_INCLUDE_4: "Consigliato per gruppi, coppie e serate tra amici",
+            APERI_SELECT_LABEL: "Aperipaint (€16 a persona)",
+            CORSI_SELECT_LABEL: "Corsi di Pittura Generali",
+            ALTRO_SELECT_LABEL: "Altra richiesta"
+        };
+
+        let activeConfig = { ...DEFAULT_EVENT_CONFIG };
+
+        function parseCfgContent(rawText) {
+            const parsed = {};
+            const lines = rawText.split(/\r?\n/);
+            for (const line of lines) {
+                const trimmed = line.trim();
+                if (!trimmed || trimmed.startsWith('#')) continue;
+                const eqIndex = trimmed.indexOf('=');
+                if (eqIndex === -1) continue;
+                const key = trimmed.slice(0, eqIndex).trim();
+                const value = trimmed.slice(eqIndex + 1).trim();
+                if (key) {
+                    parsed[key] = value;
+                }
+            }
+            return parsed;
+        }
+
+        function applyEventConfig(cfg) {
+            activeConfig = { ...DEFAULT_EVENT_CONFIG, ...cfg };
+
+            const pizzaData = activeConfig.PIZZA_DATA;
+            const pizzaPrezzo = activeConfig.PIZZA_PREZZO;
+            const aperiPrezzo = activeConfig.APERI_PREZZO;
+
+            const heroDesc = document.getElementById('hero-pizza-desc');
+            const heroData = document.getElementById('hero-pizza-data');
+            const heroPrezzo = document.getElementById('hero-pizza-prezzo');
+            if (heroDesc) heroDesc.textContent = `Il ${pizzaData}: ${activeConfig.PIZZA_DESCRIZIONE}`;
+            if (heroData) heroData.textContent = pizzaData;
+            if (heroPrezzo) heroPrezzo.textContent = `€ ${pizzaPrezzo} a persona`;
+
+            const cardPizzaData = document.getElementById('card-pizza-data');
+            const cardPizzaSub = document.getElementById('card-pizza-sottotitolo');
+            const cardPizzaPrice = document.getElementById('card-pizza-prezzo');
+            const btnPizza = document.getElementById('btn-prenota-pizza');
+            if (cardPizzaData) cardPizzaData.textContent = `🗓️ Programmato per il ${pizzaData}`;
+            if (cardPizzaSub) cardPizzaSub.textContent = activeConfig.PIZZA_SOTTOTITOLO;
+            if (cardPizzaPrice) cardPizzaPrice.textContent = `€ ${pizzaPrezzo}`;
+            if (btnPizza) btnPizza.textContent = `Prenota per Pizza e Pennello (${pizzaData})`;
+
+            const inc1 = document.getElementById('pizza-inc-1');
+            const inc2 = document.getElementById('pizza-inc-2');
+            const inc3 = document.getElementById('pizza-inc-3');
+            const inc4 = document.getElementById('pizza-inc-4');
+            if (inc1) inc1.textContent = activeConfig.PIZZA_INCLUDE_1;
+            if (inc2) inc2.textContent = activeConfig.PIZZA_INCLUDE_2;
+            if (inc3) inc3.textContent = activeConfig.PIZZA_INCLUDE_3;
+            if (inc4) inc4.textContent = activeConfig.PIZZA_INCLUDE_4;
+
+            const cardAperiStato = document.getElementById('card-aperi-stato');
+            const cardAperiSub = document.getElementById('card-aperi-sottotitolo');
+            const cardAperiPrice = document.getElementById('card-aperi-prezzo');
+            const btnAperi = document.getElementById('btn-prenota-aperi');
+            if (cardAperiStato) cardAperiStato.textContent = `🎨 ${activeConfig.APERI_STATO}`;
+            if (cardAperiSub) cardAperiSub.textContent = activeConfig.APERI_SOTTOTITOLO;
+            if (cardAperiPrice) cardAperiPrice.textContent = `€ ${aperiPrezzo}`;
+            if (btnAperi) btnAperi.textContent = `Prenota Aperipaint (€ ${aperiPrezzo})`;
+
+            const aInc1 = document.getElementById('aperi-inc-1');
+            const aInc2 = document.getElementById('aperi-inc-2');
+            const aInc3 = document.getElementById('aperi-inc-3');
+            const aInc4 = document.getElementById('aperi-inc-4');
+            if (aInc1) aInc1.textContent = activeConfig.APERI_INCLUDE_1;
+            if (aInc2) aInc2.textContent = activeConfig.APERI_INCLUDE_2;
+            if (aInc3) aInc3.textContent = activeConfig.APERI_INCLUDE_3;
+            if (aInc4) aInc4.textContent = activeConfig.APERI_INCLUDE_4;
+
+            const optPizza = document.getElementById('opt-pizza');
+            const optAperi = document.getElementById('opt-aperi');
+            const optCorsi = document.getElementById('opt-corsi');
+            const optAltro = document.getElementById('opt-altro');
+            if (optPizza) optPizza.textContent = activeConfig.PIZZA_SELECT_LABEL;
+            if (optAperi) optAperi.textContent = activeConfig.APERI_SELECT_LABEL;
+            if (optCorsi) optCorsi.textContent = activeConfig.CORSI_SELECT_LABEL;
+            if (optAltro) optAltro.textContent = activeConfig.ALTRO_SELECT_LABEL;
+        }
+
+        async function loadEventConfig() {
+            applyEventConfig(DEFAULT_EVENT_CONFIG);
+            if (window.location.protocol === 'file:') return;
+            try {
+                const response = await fetch('mealab-eventi.cfg', { cache: 'no-store' });
+                if (!response.ok) return;
+                const text = await response.text();
+                const parsed = parseCfgContent(text);
+                applyEventConfig(parsed);
+            } catch (_) {
+                // Mantiene DEFAULT_EVENT_CONFIG in caso di errore di rete
+            }
+        }
+
+        // Menu mobile + chiusura automatica sui link
         const menuBtn = document.getElementById('menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
 
-        menuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
+        function setMobileMenuOpen(isOpen) {
+            if (!mobileMenu || !menuBtn) return;
+            mobileMenu.classList.toggle('hidden', !isOpen);
+            menuBtn.setAttribute('aria-expanded', String(isOpen));
+            if (menuIcon) {
+                menuIcon.classList.toggle('fa-bars', !isOpen);
+                menuIcon.classList.toggle('fa-xmark', isOpen);
+            }
+        }
+
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                const isCurrentlyOpen = mobileMenu && !mobileMenu.classList.contains('hidden');
+                setMobileMenuOpen(!isCurrentlyOpen);
+            });
+        }
+
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+            link.addEventListener('click', () => {
+                setMobileMenuOpen(false);
+            });
         });
 
-        function selezionaEvento(nomeEvento) {
+        // Selezione evento nel form tramite data-evento-target
+        function selezionaEvento(targetValue) {
             const select = document.getElementById('select-evento');
+            if (!select) return;
             for (let i = 0; i < select.options.length; i++) {
-                if (select.options[i].text.includes(nomeEvento)) {
+                if (select.options[i].value === targetValue) {
                     select.selectedIndex = i;
                     break;
                 }
             }
         }
 
-        function inviaWhatsApp(event) {
-            event.preventDefault();
+        document.querySelectorAll('[data-evento-target]').forEach((el) => {
+            el.addEventListener('click', () => {
+                const target = el.getAttribute('data-evento-target');
+                if (target) {
+                    selezionaEvento(target);
+                }
+            });
+        });
 
-            const nome = document.getElementById('nome').value.trim();
-            const telefono = document.getElementById('telefono').value.trim();
-            const evento = document.getElementById('select-evento').value;
-            const persone = document.getElementById('persone').value;
-            const note = document.getElementById('note').value.trim();
+        // Invio prenotazione WhatsApp con fallback link
+        const bookingForm = document.getElementById('booking-form');
+        if (bookingForm) {
+            bookingForm.addEventListener('submit', (event) => {
+                event.preventDefault();
 
-            let messaggio = `Ciao Mealab! Vorrei effettuare una prenotazione 🎨\n\n`;
-            messaggio += `👤 *Nome:* ${nome}\n`;
-            messaggio += `📞 *Telefono:* ${telefono}\n`;
-            messaggio += `🖌️ *Evento/Corso:* ${evento}\n`;
-            messaggio += `👥 *Partecipanti:* ${persone}\n`;
+                const nome = document.getElementById('nome').value.trim();
+                const telefono = document.getElementById('telefono').value.trim();
+                const selectEl = document.getElementById('select-evento');
+                const eventoLabel = selectEl ? selectEl.options[selectEl.selectedIndex].text : '';
+                const persone = document.getElementById('persone').value;
+                const note = document.getElementById('note').value.trim();
 
-            if (note) {
-                messaggio += `📝 *Note:* ${note}\n`;
-            }
+                let messaggio = `Ciao Mealab! Vorrei effettuare una prenotazione 🎨\n\n`;
+                messaggio += `👤 *Nome:* ${nome}\n`;
+                messaggio += `📞 *Telefono:* ${telefono}\n`;
+                messaggio += `🖌️ *Evento/Corso:* ${eventoLabel}\n`;
+                messaggio += `👥 *Partecipanti:* ${persone}\n`;
 
-            const numeroDestinatario = "393773097253";
-            const urlWhatsApp = `https://wa.me/${numeroDestinatario}?text=${encodeURIComponent(messaggio)}`;
+                if (note) {
+                    messaggio += `📝 *Note:* ${note}\n`;
+                }
 
-            window.open(urlWhatsApp, '_blank', 'noopener,noreferrer');
+                const numeroDestinatario = "393773097253";
+                const urlWhatsApp = `https://wa.me/${numeroDestinatario}?text=${encodeURIComponent(messaggio)}`;
+
+                const feedbackBox = document.getElementById('whatsapp-feedback');
+                const fallbackLink = document.getElementById('whatsapp-fallback-link');
+                if (fallbackLink) {
+                    fallbackLink.href = urlWhatsApp;
+                }
+                if (feedbackBox) {
+                    feedbackBox.classList.remove('hidden');
+                }
+
+                window.open(urlWhatsApp, '_blank', 'noopener,noreferrer');
+            });
         }
+
+        // Gestione banner cookie
+        const COOKIE_STORAGE_KEY = 'mealab_cookie_consent_v1';
+        const cookieBanner = document.getElementById('cookie-banner');
+        const cookieAcceptBtn = document.getElementById('cookie-accept');
+        const cookieEssentialBtn = document.getElementById('cookie-essential');
+        const openCookieBtn = document.getElementById('open-cookie-settings');
+
+        function saveCookieChoice(choice) {
+            try {
+                localStorage.setItem(COOKIE_STORAGE_KEY, JSON.stringify({
+                    choice: choice,
+                    updatedAt: new Date().toISOString()
+                }));
+            } catch (_) {
+                // Ignora se localStorage non è disponibile
+            }
+            if (cookieBanner) {
+                cookieBanner.classList.add('hidden');
+            }
+        }
+
+        function initCookieBanner() {
+            let existing = null;
+            try {
+                existing = localStorage.getItem(COOKIE_STORAGE_KEY);
+            } catch (_) {
+                existing = null;
+            }
+            if (!existing && cookieBanner) {
+                cookieBanner.classList.remove('hidden');
+            }
+        }
+
+        if (cookieAcceptBtn) {
+            cookieAcceptBtn.addEventListener('click', () => saveCookieChoice('all'));
+        }
+        if (cookieEssentialBtn) {
+            cookieEssentialBtn.addEventListener('click', () => saveCookieChoice('essential'));
+        }
+        if (openCookieBtn && cookieBanner) {
+            openCookieBtn.addEventListener('click', () => {
+                cookieBanner.classList.remove('hidden');
+            });
+        }
+
+        loadEventConfig();
+        initCookieBanner();
     </script>
 </body>
 </html>
