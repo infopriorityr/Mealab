@@ -44,6 +44,19 @@
     }
     </script>
 
+    <!-- Google Consent Mode v2 (default negato fino a consenso esplicito GDPR) -->
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('consent', 'default', {
+            'analytics_storage': 'denied',
+            'ad_storage': 'denied',
+            'ad_user_data': 'denied',
+            'ad_personalization': 'denied',
+            'wait_for_update': 500
+        });
+    </script>
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
@@ -111,6 +124,26 @@
     </header>
 
     <main>
+        <!-- Carosello Foto Iniziale (da .\img\img.cfg) -->
+        <section id="galleria-iniziale" aria-label="Galleria fotografica Mealab" class="bg-stone-950 border-b border-stone-800">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+                <div class="relative rounded-3xl overflow-hidden bg-stone-900 border border-stone-800 shadow-2xl">
+                    <div id="carousel-track" class="relative h-64 sm:h-80 md:h-[440px] w-full overflow-hidden">
+                        <div id="carousel-slides" class="flex h-full w-full transition-transform duration-500 ease-out"></div>
+
+                        <button id="carousel-prev" type="button" aria-label="Foto precedente" class="hidden absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-10 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-stone-950/70 hover:bg-amber-600 text-white border border-white/15 flex items-center justify-center transition backdrop-blur-sm cursor-pointer">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button id="carousel-next" type="button" aria-label="Foto successiva" class="hidden absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-10 w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-stone-950/70 hover:bg-amber-600 text-white border border-white/15 flex items-center justify-center transition backdrop-blur-sm cursor-pointer">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <div id="carousel-dots" class="bg-stone-900/95 px-4 py-3 flex items-center justify-center gap-2 border-t border-stone-800"></div>
+                </div>
+            </div>
+        </section>
+
         <!-- Hero Section -->
         <section class="relative bg-stone-900 text-white overflow-hidden py-24 lg:py-32">
             <div class="absolute inset-0 opacity-40 bg-[radial-gradient(#d97706_1px,transparent_1px)] [background-size:16px_16px]"></div>
@@ -563,12 +596,14 @@
                         <h3 class="font-bold text-stone-900">2. Tipologia di dati trattati e modalità</h3>
                         <p><strong>Dati di navigazione:</strong> i sistemi informatici acquisiscono alcuni dati tecnici (es. indirizzo IP, browser, orario della richiesta) necessari al funzionamento e alla sicurezza della connessione.</p>
                         <p class="mt-1"><strong>Dati conferiti volontariamente:</strong> compilando il modulo di prenotazione, i dati inseriti (nome, telefono, evento scelto, numero partecipanti ed eventuali note) non vengono salvati in database del sito web, ma vengono composti localmente nel tuo browser per aprire una chat diretta tramite <strong>WhatsApp</strong>.</p>
+                        <p class="mt-1"><strong>Dati statistici (Google Analytics):</strong> previo tuo consenso esplicito, vengono raccolti dati di navigazione e interazione in forma aggregata/statistica per migliorare il sito.</p>
                     </div>
 
                     <div>
                         <h3 class="font-bold text-stone-900">3. Finalità e Base Giuridica (Art. 6 GDPR)</h3>
                         <ul class="list-disc pl-5 space-y-1">
                             <li><strong>Gestione prenotazioni e richieste di informazioni:</strong> esecuzione di misure precontrattuali o contrattuali adottate su richiesta dell'interessato (art. 6, par. 1, lett. b GDPR).</li>
+                            <li><strong>Analisi statistica dell'utilizzo del sito (Google Analytics):</strong> esclusivamente previo consenso libero, specifico, informato e inequivocabile dell'utente (art. 6, par. 1, lett. a GDPR e art. 122 Codice Privacy).</li>
                             <li><strong>Adempimenti amministrativi, fiscali e di legge:</strong> obbligo legale cui è soggetto il Titolare (art. 6, par. 1, lett. c GDPR).</li>
                             <li><strong>Sicurezza informatica e prevenzione abusi:</strong> legittimo interesse del Titolare (art. 6, par. 1, lett. f GDPR).</li>
                         </ul>
@@ -576,41 +611,47 @@
 
                     <div>
                         <h3 class="font-bold text-stone-900">4. Destinatari e Trasferimento dati extra-UE</h3>
-                        <p>Utilizzando il collegamento a WhatsApp, i dati del messaggio vengono trattati da <strong>WhatsApp Ireland Limited / Meta Platforms Inc.</strong> secondo le rispettive informative privacy. Eventuali trasferimenti verso gli Stati Uniti avvengono sulla base dell'<strong>EU-US Data Privacy Framework</strong> o delle Clausole Contrattuali Standard (SCC) approvate dalla Commissione Europea. Il sito utilizza inoltre reti CDN per font e icone tecniche (Google Fonts, Cloudflare/jsDelivr).</p>
+                        <p>Utilizzando il collegamento a WhatsApp, i dati del messaggio vengono trattati da <strong>WhatsApp Ireland Limited / Meta Platforms Inc.</strong> secondo le rispettive informative privacy. In caso di consenso all'analisi statistica, i dati vengono trattati da <strong>Google Ireland Limited / Google LLC</strong> tramite <strong>Google Analytics</strong>. Eventuali trasferimenti verso gli Stati Uniti avvengono sulla base dell'<strong>EU-US Data Privacy Framework</strong> o delle Clausole Contrattuali Standard (SCC) approvate dalla Commissione Europea. Il sito utilizza inoltre reti CDN per font e icone tecniche (Google Fonts, Cloudflare/jsDelivr).</p>
                     </div>
 
                     <div>
                         <h3 class="font-bold text-stone-900">5. Periodo di Conservazione</h3>
-                        <p>I dati scambiati su WhatsApp per la prenotazione sono conservati per il tempo strettamente necessario alla gestione dell'evento o del corso richiesto e, in caso di perfezionamento fiscale/contabile, per 10 anni come previsto dalla normativa civilistica e tributaria italiana.</p>
+                        <p>I dati scambiati su WhatsApp per la prenotazione sono conservati per il tempo strettamente necessario alla gestione dell'evento o del corso richiesto e, in caso di perfezionamento fiscale/contabile, per 10 anni come previsto dalla normativa civilistica e tributaria italiana. I dati raccolti tramite Google Analytics sono conservati per il periodo configurato nella proprietà GA4 (es. 2 o 14 mesi) o fino a revoca del consenso.</p>
                     </div>
 
                     <div>
                         <h3 class="font-bold text-stone-900">6. Diritti dell'Interessato (Artt. 15–22 GDPR)</h3>
-                        <p>Hai diritto di chiedere al Titolare l'accesso ai tuoi dati personali, la rettifica, la cancellazione, la limitazione del trattamento, la portabilità dei dati nonché di opporti al loro trattamento. Puoi esercitare tali diritti scrivendo al Titolare all'indirizzo PEC <a href="mailto:martasaccenti@pec.it" class="underline text-amber-800">martasaccenti@pec.it</a> o al numero +39 377 309 7253. Hai inoltre diritto di proporre reclamo al <strong>Garante per la Protezione dei Dati Personali</strong> (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener noreferrer" class="underline text-amber-800">www.garanteprivacy.it</a>).</p>
+                        <p>Hai diritto di chiedere al Titolare l'accesso ai tuoi dati personali, la rettifica, la cancellazione, la limitazione del trattamento, la portabilità dei dati nonché di opporti al loro trattamento o revocare il consenso in qualsiasi momento senza pregiudicare la liceità del trattamento basata sul consenso prima della revoca. Puoi esercitare tali diritti scrivendo al Titolare all'indirizzo PEC <a href="mailto:martasaccenti@pec.it" class="underline text-amber-800">martasaccenti@pec.it</a> o al numero +39 377 309 7253. Hai inoltre diritto di proporre reclamo al <strong>Garante per la Protezione dei Dati Personali</strong> (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener noreferrer" class="underline text-amber-800">www.garanteprivacy.it</a>).</p>
                     </div>
                 </div>
 
                 <!-- Sezione Cookie -->
                 <div id="panel-cookie" class="hidden space-y-4">
-                    <p class="text-xs text-stone-500">Informativa estesa sull'uso dei cookie e strumenti di archiviazione locale ai sensi dell'art. 122 del D.Lgs. 196/2003 e delle Linee guida del Garante Privacy.</p>
+                    <p class="text-xs text-stone-500">Informativa estesa sull'uso dei cookie e strumenti di archiviazione locale ai sensi dell'art. 122 del D.Lgs. 196/2003, del Regolamento (UE) 2016/679 (GDPR) e delle Linee guida del Garante Privacy.</p>
 
                     <div>
                         <h3 class="font-bold text-stone-900">1. Cosa sono i cookie e l'archiviazione locale</h3>
-                        <p>I cookie e gli strumenti analoghi (come <code>localStorage</code>) sono piccoli file o stringhe salvati nel browser dell'utente per garantire il corretto funzionamento del sito e memorizzare le preferenze di consenso.</p>
+                        <p>I cookie e gli strumenti analoghi (come <code>localStorage</code>) sono piccoli file di testo o stringhe salvati nel browser dell'utente per garantire il corretto funzionamento del sito, memorizzare le preferenze e, previo consenso, analizzare l'utilizzo delle pagine.</p>
                     </div>
 
                     <div>
-                        <h3 class="font-bold text-stone-900">2. Categorie utilizzate su questo sito</h3>
-                        <ul class="list-disc pl-5 space-y-1.5">
-                            <li><strong>Tecnici e strettamente necessari (sempre attivi):</strong> memorizzano esclusivamente la tua scelta sul banner cookie (chiave <code>mealab_cookie_consent_v1</code>) per non riproporlo ad ogni visita. Non richiedono consenso preventivo.</li>
-                            <li><strong>Preferenze / Funzionalità esterne (opzionali):</strong> attivabili solo previo tuo consenso esplicito per eventuali integrazioni future.</li>
-                            <li><strong>Statistiche e Marketing di terze parti:</strong> al momento questo sito <strong>non installa</strong> cookie di profilazione pubblicitaria né Google Analytics. I collegamenti a Instagram e WhatsApp sono semplici link esterni che si attivano solo se cliccati volontariamente dall'utente.</li>
+                        <h3 class="font-bold text-stone-900">2. Categorie di cookie e strumenti utilizzati su questo sito</h3>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>
+                                <strong>Cookie e strumenti tecnici strettamente necessari (sempre attivi):</strong> memorizzano esclusivamente la tua scelta sul consenso cookie (chiave <code>mealab_cookie_consent_v1</code>) e mantengono lo stato iniziale di Google Consent Mode in modalità negata finché non esprimi una scelta. Non richiedono consenso preventivo ai sensi dell'art. 122, comma 1, del Codice Privacy.
+                            </li>
+                            <li>
+                                <strong>Cookie di statistica e misurazione — Google Analytics (soggetti a consenso preventivo):</strong> attivati <strong>solo dopo il tuo consenso esplicito</strong> (tramite "Accetta tutti" o attivando la categoria Statistiche/Analisi in "Personalizza"). Consentono di raccogliere informazioni statistiche sull'uso del sito (pagine visitate, durata della sessione, dispositivo/browser, origine del traffico) tramite Google Analytics (Google Ireland Limited / Google LLC). In assenza di consenso, lo script di Google Analytics non viene caricato e <code>analytics_storage</code> resta impostato su <code>denied</code>.
+                            </li>
+                            <li>
+                                <strong>Preferenze e funzionalità esterne (opzionali):</strong> attivabili solo previo tuo consenso esplicito per eventuali integrazioni future. I collegamenti a Instagram e WhatsApp sono semplici link esterni che si attivano solo se cliccati volontariamente dall'utente.
+                            </li>
                         </ul>
                     </div>
 
                     <div>
-                        <h3 class="font-bold text-stone-900">3. Come revocare o modificare il consenso</h3>
-                        <p>Puoi modificare o revocare in qualsiasi momento le tue preferenze cliccando su <strong>"Gestisci Preferenze Cookie"</strong> nel footer del sito oppure cancellando i dati di navigazione dalle impostazioni del tuo browser.</p>
+                        <h3 class="font-bold text-stone-900">3. Come prestare, negare, modificare o revocare il consenso</h3>
+                        <p>Al primo accesso il banner ti consente di scegliere con pari evidenza tra <strong>"Solo tecnici"</strong> (rifiuto dei cookie non necessari), <strong>"Personalizza"</strong> e <strong>"Accetta tutti"</strong>, oppure di chiudere il banner mantenendo attivi solo i cookie tecnici. Puoi modificare o revocare il consenso in qualsiasi momento — in modo semplice e gratuito — cliccando su <strong>"Gestisci Preferenze Cookie"</strong> nel footer del sito oppure cancellando i cookie e i dati del sito dalle impostazioni del tuo browser.</p>
                     </div>
                 </div>
             </div>
@@ -623,7 +664,7 @@
         </div>
     </div>
 
-    <!-- Banner Cookie conforme Linee Guida Garante Privacy -->
+    <!-- Banner Cookie conforme Linee Guida Garante Privacy e GDPR -->
     <div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Informativa e gestione cookie" class="hidden fixed bottom-4 left-4 right-4 md:left-6 md:right-auto md:max-w-lg z-50 bg-white text-stone-800 border border-stone-300 rounded-2xl shadow-2xl p-5 space-y-4">
         <div class="flex items-start gap-3">
             <div class="bg-amber-100 text-amber-800 p-2.5 rounded-xl shrink-0">
@@ -637,7 +678,7 @@
                     </button>
                 </div>
                 <p class="text-xs text-stone-600 leading-relaxed">
-                    Utilizziamo strumenti tecnici strettamente necessari al funzionamento del sito e, solo con il tuo consenso facoltativo, funzionalità aggiuntive. Consulta la
+                    Utilizziamo cookie tecnici necessari e, previo tuo consenso, <strong>Google Analytics</strong> per statistiche d'uso del sito e funzionalità opzionali. Consulta la
                     <button type="button" data-open-legal="cookie" class="underline font-semibold text-amber-800 hover:text-amber-950 cursor-pointer">Cookie Policy</button>
                     e l'<button type="button" data-open-legal="privacy" class="underline font-semibold text-amber-800 hover:text-amber-950 cursor-pointer">Informativa Privacy</button>.
                 </p>
@@ -649,9 +690,16 @@
             <label class="flex items-center justify-between gap-3">
                 <span>
                     <strong class="text-stone-900 block">Tecnici e necessari</strong>
-                    <span class="text-stone-500">Indispensabili per salvare le preferenze di consenso.</span>
+                    <span class="text-stone-500">Indispensabili per il funzionamento e per salvare le preferenze di consenso.</span>
                 </span>
                 <input type="checkbox" checked disabled class="w-4 h-4 accent-amber-600">
+            </label>
+            <label class="flex items-center justify-between gap-3 cursor-pointer">
+                <span>
+                    <strong class="text-stone-900 block">Statistiche (Google Analytics)</strong>
+                    <span class="text-stone-500">Misura in forma statistica l'utilizzo delle pagine previo consenso GDPR.</span>
+                </span>
+                <input id="consent-analytics" type="checkbox" class="w-4 h-4 accent-amber-600">
             </label>
             <label class="flex items-center justify-between gap-3 cursor-pointer">
                 <span>
@@ -687,6 +735,9 @@
 
     <!-- JavaScript Interattivo -->
     <script>
+        // Sostituisci con il tuo Measurement ID Google Analytics 4 reale (es. G-XXXXXXXXXX)
+        const GA_MEASUREMENT_ID = 'G-XXXXXXXXXX';
+
         const DEFAULT_EVENT_CONFIG = {
             PIZZA_DATA: "14 Gennaio",
             PIZZA_PREZZO: "25",
@@ -798,6 +849,169 @@
                 // Mantiene DEFAULT_EVENT_CONFIG in caso di errore di rete
             }
         }
+
+        // Carosello Foto da .\img\img.cfg
+        // Supporta in .\img\img.cfg sia righe con soli nomi file (es. foto1.jpg)
+        // sia coppie chiave=valore (es. IMG_1=foto1.jpg oppure FOTO=foto1.jpg | Didascalia)
+        let carouselImages = [];
+        let currentSlideIndex = 0;
+
+        function parseImgCfg(rawText) {
+            const items = [];
+            const lines = rawText.split(/\r?\n/);
+
+            for (const line of lines) {
+                const trimmed = line.trim();
+                if (!trimmed || trimmed.startsWith('#') || trimmed.startsWith(';')) continue;
+
+                let rawEntry = trimmed;
+                const eqIndex = trimmed.indexOf('=');
+                if (eqIndex !== -1) {
+                    rawEntry = trimmed.slice(eqIndex + 1).trim();
+                }
+
+                if (!rawEntry) continue;
+
+                let filePart = rawEntry;
+                let captionPart = '';
+                const pipeIndex = rawEntry.indexOf('|');
+                if (pipeIndex !== -1) {
+                    filePart = rawEntry.slice(0, pipeIndex).trim();
+                    captionPart = rawEntry.slice(pipeIndex + 1).trim();
+                }
+
+                // Rimuove eventuali prefissi .\img\ o ./img/ o img/
+                const cleanedFile = filePart
+                    .replace(/^\.[\\/]+img[\\/]+/i, '')
+                    .replace(/^img[\\/]+/i, '')
+                    .replace(/^["']|["']$/g, '')
+                    .trim();
+
+                if (!cleanedFile) continue;
+
+                const src = `./img/${encodeURIComponent(cleanedFile).replace(/%2F/g, '/')}`;
+                const fallbackAlt = cleanedFile.replace(/\.[^/.]+$/, '').replace(/[-_]+/g, ' ');
+                items.push({
+                    src,
+                    alt: captionPart || `Foto Mealab - ${fallbackAlt}`,
+                    caption: captionPart
+                });
+            }
+
+            return items;
+        }
+
+        function updateCarouselPosition() {
+            const slidesEl = document.getElementById('carousel-slides');
+            const dotsEl = document.getElementById('carousel-dots');
+            if (!slidesEl || carouselImages.length === 0) return;
+
+            slidesEl.style.transform = `translateX(-${currentSlideIndex * 100}%)`;
+
+            if (dotsEl) {
+                const dotButtons = dotsEl.querySelectorAll('button[data-slide-index]');
+                dotButtons.forEach((btn, idx) => {
+                    const isActive = idx === currentSlideIndex;
+                    btn.className = isActive
+                        ? 'w-7 h-2.5 rounded-full bg-amber-400 transition-all cursor-pointer'
+                        : 'w-2.5 h-2.5 rounded-full bg-stone-600 hover:bg-stone-400 transition-all cursor-pointer';
+                    btn.setAttribute('aria-current', isActive ? 'true' : 'false');
+                });
+            }
+        }
+
+        function goToSlide(index) {
+            if (carouselImages.length === 0) return;
+            const total = carouselImages.length;
+            currentSlideIndex = ((index % total) + total) % total;
+            updateCarouselPosition();
+        }
+
+        function renderCarousel(items) {
+            const sectionEl = document.getElementById('galleria-iniziale');
+            const slidesEl = document.getElementById('carousel-slides');
+            const dotsEl = document.getElementById('carousel-dots');
+            const prevBtn = document.getElementById('carousel-prev');
+            const nextBtn = document.getElementById('carousel-next');
+
+            if (!slidesEl || !dotsEl) return;
+
+            carouselImages = items;
+            currentSlideIndex = 0;
+            slidesEl.innerHTML = '';
+            dotsEl.innerHTML = '';
+
+            if (!items || items.length === 0) {
+                if (sectionEl) sectionEl.classList.add('hidden');
+                return;
+            }
+
+            if (sectionEl) sectionEl.classList.remove('hidden');
+
+            items.forEach((item, idx) => {
+                const slide = document.createElement('div');
+                slide.className = 'relative min-w-full h-full flex items-center justify-center bg-stone-950 shrink-0';
+
+                const img = document.createElement('img');
+                img.src = item.src;
+                img.alt = item.alt;
+                img.loading = idx === 0 ? 'eager' : 'lazy';
+                img.className = 'w-full h-full object-cover';
+                img.addEventListener('error', () => {
+                    slide.innerHTML = `<div class="text-stone-400 text-sm p-6 text-center">Immagine non disponibile: <span class="font-mono text-amber-300">${item.src}</span></div>`;
+                });
+
+                slide.appendChild(img);
+
+                if (item.caption) {
+                    const cap = document.createElement('div');
+                    cap.className = 'hidden sm:block absolute bottom-4 left-4 right-4 sm:left-auto sm:right-6 max-w-md bg-stone-950/75 backdrop-blur-sm text-white text-xs sm:text-sm px-4 py-2.5 rounded-2xl border border-white/10';
+                    cap.textContent = item.caption;
+                    slide.appendChild(cap);
+                }
+
+                slidesEl.appendChild(slide);
+
+                const dot = document.createElement('button');
+                dot.type = 'button';
+                dot.setAttribute('data-slide-index', String(idx));
+                dot.setAttribute('aria-label', `Vai alla foto ${idx + 1}`);
+                dot.addEventListener('click', () => goToSlide(idx));
+                dotsEl.appendChild(dot);
+            });
+
+            const showArrows = items.length > 1;
+            if (prevBtn) prevBtn.classList.toggle('hidden', !showArrows);
+            if (nextBtn) nextBtn.classList.toggle('hidden', !showArrows);
+
+            updateCarouselPosition();
+        }
+
+        async function loadCarouselFromCfg() {
+            const sectionEl = document.getElementById('galleria-iniziale');
+            if (window.location.protocol === 'file:') {
+                if (sectionEl) sectionEl.classList.add('hidden');
+                return;
+            }
+
+            try {
+                const response = await fetch('./img/img.cfg', { cache: 'no-store' });
+                if (!response.ok) {
+                    if (sectionEl) sectionEl.classList.add('hidden');
+                    return;
+                }
+                const text = await response.text();
+                const parsedItems = parseImgCfg(text);
+                renderCarousel(parsedItems);
+            } catch (_) {
+                if (sectionEl) sectionEl.classList.add('hidden');
+            }
+        }
+
+        const prevSlideBtn = document.getElementById('carousel-prev');
+        const nextSlideBtn = document.getElementById('carousel-next');
+        if (prevSlideBtn) prevSlideBtn.addEventListener('click', () => goToSlide(currentSlideIndex - 1));
+        if (nextSlideBtn) nextSlideBtn.addEventListener('click', () => goToSlide(currentSlideIndex + 1));
 
         // Menu mobile + chiusura automatica sui link
         const menuBtn = document.getElementById('menu-btn');
@@ -944,20 +1158,60 @@
             });
         }
 
-        // Gestione Consenso Cookie (conforme Linee guida Garante Privacy)
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && legalModal && !legalModal.classList.contains('hidden')) {
+                closeLegalModal();
+            }
+        });
+
+        // Gestione Consenso Cookie + Google Analytics conforme GDPR
         const COOKIE_STORAGE_KEY = 'mealab_cookie_consent_v1';
         const CONSENT_EXPIRY_DAYS = 180;
         const cookieBanner = document.getElementById('cookie-banner');
         const cookiePrefsPanel = document.getElementById('cookie-preferences-panel');
+        const consentAnalyticsCheckbox = document.getElementById('consent-analytics');
         const consentPrefCheckbox = document.getElementById('consent-preferences');
         const cookieSaveCustomBtn = document.getElementById('cookie-save-custom');
 
-        function saveCookieChoice(preferencesAccepted) {
+        let gaScriptInjected = false;
+
+        function loadGoogleAnalyticsScript() {
+            if (gaScriptInjected) return;
+            if (!GA_MEASUREMENT_ID || GA_MEASUREMENT_ID === 'G-XXXXXXXXXX') return;
+
+            gaScriptInjected = true;
+            const script = document.createElement('script');
+            script.async = true;
+            script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_MEASUREMENT_ID)}`;
+            document.head.appendChild(script);
+
+            gtag('js', new Date());
+            gtag('config', GA_MEASUREMENT_ID, {
+                'anonymize_ip': true
+            });
+        }
+
+        function applyGoogleAnalyticsConsent(analyticsAccepted) {
+            if (typeof gtag === 'function') {
+                gtag('consent', 'update', {
+                    'analytics_storage': analyticsAccepted ? 'granted' : 'denied'
+                });
+            }
+            if (analyticsAccepted) {
+                loadGoogleAnalyticsScript();
+            }
+        }
+
+        function saveCookieChoice(analyticsAccepted, preferencesAccepted) {
+            const analyticsGrant = Boolean(analyticsAccepted);
+            const prefsGrant = Boolean(preferencesAccepted);
+
             const now = new Date();
             const expiresAt = new Date(now.getTime() + CONSENT_EXPIRY_DAYS * 24 * 60 * 60 * 1000);
             const payload = {
                 necessary: true,
-                preferences: Boolean(preferencesAccepted),
+                analytics: analyticsGrant,
+                preferences: prefsGrant,
                 updatedAt: now.toISOString(),
                 expiresAt: expiresAt.toISOString()
             };
@@ -967,6 +1221,8 @@
             } catch (_) {
                 // Ignora se storage non disponibile
             }
+
+            applyGoogleAnalyticsConsent(analyticsGrant);
 
             if (cookieBanner) cookieBanner.classList.add('hidden');
             if (cookiePrefsPanel) cookiePrefsPanel.classList.add('hidden');
@@ -990,10 +1246,17 @@
 
         function initCookieBanner() {
             const existing = loadCookieChoice();
-            if (!existing && cookieBanner) {
-                cookieBanner.classList.remove('hidden');
-            } else if (existing && consentPrefCheckbox) {
-                consentPrefCheckbox.checked = Boolean(existing.preferences);
+            if (!existing) {
+                applyGoogleAnalyticsConsent(false);
+                if (cookieBanner) {
+                    cookieBanner.classList.remove('hidden');
+                }
+            } else {
+                const analyticsGrant = Boolean(existing.analytics);
+                const prefsGrant = Boolean(existing.preferences);
+                if (consentAnalyticsCheckbox) consentAnalyticsCheckbox.checked = analyticsGrant;
+                if (consentPrefCheckbox) consentPrefCheckbox.checked = prefsGrant;
+                applyGoogleAnalyticsConsent(analyticsGrant);
             }
         }
 
@@ -1003,9 +1266,9 @@
         const btnCustomize = document.getElementById('cookie-customize');
         const btnOpenSettings = document.getElementById('open-cookie-settings');
 
-        if (btnReject) btnReject.addEventListener('click', () => saveCookieChoice(false));
-        if (btnCloseX) btnCloseX.addEventListener('click', () => saveCookieChoice(false));
-        if (btnAccept) btnAccept.addEventListener('click', () => saveCookieChoice(true));
+        if (btnReject) btnReject.addEventListener('click', () => saveCookieChoice(false, false));
+        if (btnCloseX) btnCloseX.addEventListener('click', () => saveCookieChoice(false, false));
+        if (btnAccept) btnAccept.addEventListener('click', () => saveCookieChoice(true, true));
 
         if (btnCustomize) {
             btnCustomize.addEventListener('click', () => {
@@ -1016,13 +1279,19 @@
 
         if (cookieSaveCustomBtn) {
             cookieSaveCustomBtn.addEventListener('click', () => {
-                saveCookieChoice(consentPrefCheckbox ? consentPrefCheckbox.checked : false);
+                saveCookieChoice(
+                    consentAnalyticsCheckbox ? consentAnalyticsCheckbox.checked : false,
+                    consentPrefCheckbox ? consentPrefCheckbox.checked : false
+                );
             });
         }
 
         if (btnOpenSettings && cookieBanner) {
             btnOpenSettings.addEventListener('click', () => {
                 const existing = loadCookieChoice();
+                if (consentAnalyticsCheckbox) {
+                    consentAnalyticsCheckbox.checked = existing ? Boolean(existing.analytics) : false;
+                }
                 if (consentPrefCheckbox) {
                     consentPrefCheckbox.checked = existing ? Boolean(existing.preferences) : false;
                 }
@@ -1033,6 +1302,7 @@
         const yearSpan = document.getElementById('current-year');
         if (yearSpan) yearSpan.textContent = String(new Date().getFullYear());
 
+        loadCarouselFromCfg();
         loadEventConfig();
         initCookieBanner();
     </script>
